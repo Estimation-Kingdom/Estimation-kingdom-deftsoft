@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ShareRoomTable_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 8706582768536e0478b2822c084b4ae7, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 8001310720
+    m_Localized: ShareRoom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 972217274368
+    m_Localized: Share Room ID with in-game friends.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1245182578688
+    m_Localized: Search Players...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1973745766400
+    m_Localized: Your Room ID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2063071858688
+    m_Localized: MJK578
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2530548011008
+    m_Localized: SHARE ROOM ID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4075893182464
+    m_Localized: Full Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4204205330432
+    m_Localized: 'Wins : 10'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

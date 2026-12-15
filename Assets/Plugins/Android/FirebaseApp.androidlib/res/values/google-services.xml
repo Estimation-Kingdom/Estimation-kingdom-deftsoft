@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id,@string/default_android_client_id,@string/default_web_client_id">
+  <string name="gcm_defaultSenderId" translatable="false">334507671197</string>
+  <string name="google_storage_bucket" translatable="false">estimation-kingdom-979f3.appspot.com</string>
+  <string name="project_id" translatable="false">estimation-kingdom-979f3</string>
+  <string name="google_api_key" translatable="false">AIzaSyCT77klLQj_3Y3JBwyhOH0NVdzEpuhxtFQ</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCT77klLQj_3Y3JBwyhOH0NVdzEpuhxtFQ</string>
+  <string name="google_app_id" translatable="false">1:334507671197:android:9185257a29f5e332d99e74</string>
+  <string name="default_android_client_id" translatable="false">334507671197-mfd40t6ptmi3sto0ta880a0d765pa0sp.apps.googleusercontent.com</string>
+  <string name="default_web_client_id" translatable="false">334507671197-pre4tko9visdm51885vi06n88vhev887.apps.googleusercontent.com</string>
+</resources>

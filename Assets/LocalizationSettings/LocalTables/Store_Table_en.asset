@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Table_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 04b2c5f83f585cc40a65f0e5e1490176, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 7691960320
+    m_Localized: '10,000 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 103238205440
+    m_Localized: '50,000 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 163350970368
+    m_Localized: '100,000 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 234960322560
+    m_Localized: '500,000 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 290018951168
+    m_Localized: 1,000,000
+    m_Metadata:
+      m_Items: []
+  - m_Id: 990232838144
+    m_Localized: $1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1151965200384
+    m_Localized: $3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1216691699712
+    m_Localized: $5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1295968239616
+    m_Localized: $20
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1359801352192
+    m_Localized: $35
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2827635785728
+    m_Localized: Diamond
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2900050444288
+    m_Localized: 1000,000 Coins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3046343573504
+    m_Localized: 5000,000 Coins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3125431369728
+    m_Localized: 10,000,000
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5261540065280
+    m_Localized: FLOWERS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5368587091968
+    m_Localized: JUICE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5432269209600
+    m_Localized: Stupid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9850574209024
+    m_Localized: Yalla Bena
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9919121719296
+    m_Localized: '''ana nasahatuk wa''ant birihatik'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9980727656448
+    m_Localized: abaeat yalliy bitbiet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10037333983232
+    m_Localized: ya eayni ealhulw limaa tabahdilah alayam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10518772973568
+    m_Localized: CARD SHAPE 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10593431584768
+    m_Localized: CARD SHAPE 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18885234673491968
+    m_Localized: wana mali ya limbi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18885366802456576
+    m_Localized: wallah ta'atharat lik lahzat abki
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18885480304517120
+    m_Localized: salat alnabii 'ahsan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18885536353001472
+    m_Localized: shakluk fahum ya nisatan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18885588995710976
+    m_Localized: thanak yu firi matsh
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18885649393688576
+    m_Localized: ahw kifi kadah
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18885700396425216
+    m_Localized: ahrib ya yasin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18885752850391040
+    m_Localized: ana mama yal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18885818101178368
+    m_Localized: ana baba yl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18886418318663680
+    m_Localized: almal alhalal aho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20011094029803520
+    m_Localized: 5,000,000
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20012092706168832
+    m_Localized: CARD SHAPE 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22872870429827072
+    m_Localized: CARD SHAPE 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22872957574881280
+    m_Localized: CARD SHAPE 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22873051388878848
+    m_Localized: CARD SHAPE 6
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

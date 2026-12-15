@@ -1,0 +1,1 @@
+Don't Put FirebaseNotificationManager gameobject as a child, if you want to use it on Don't Destroy On Load.

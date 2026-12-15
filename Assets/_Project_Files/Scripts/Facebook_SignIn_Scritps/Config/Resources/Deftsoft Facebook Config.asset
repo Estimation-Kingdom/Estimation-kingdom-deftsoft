@@ -1,0 +1,248 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecdbbd64ebf2d56428801fbbd520d65a, type: 3}
+  m_Name: Deftsoft Facebook Config
+  m_EditorClassIdentifier: 
+  appId: 818628080324812
+  clientToken: 629b72e9c41006359cb727383dd9da7f
+  permissions:
+  - permissionName: public_profile
+    description: The public_profile permission allows an app to read the Default
+      Public Profile Fields on the User node. This permission is automatically granted
+      to all apps
+    isEnabled: 1
+  - permissionName: email
+    description: The email permission allows your app to read a person's primary
+      email address
+    isEnabled: 1
+  - permissionName: ads_management
+    description: The ads_management permission allows your app to both read and manage
+      the Ads account it owns, or has been granted access to, by the Ad account owner
+    isEnabled: 0
+  - permissionName: ads_read
+    description: The ads_read permission allows your app to access the Ads Insights
+      API to pull Ads report information for Ad accounts you own or have been granted
+      access to by the owner or owners of other ad accounts through this permission.
+      This permissions also grants your app access to the Server-Side API to allow
+      advertisers to send web events from their servers directly to Facebook
+    isEnabled: 0
+  - permissionName: attribution_read
+    description: The attribution_read permission grants your app access to the Attribution
+      API to pull attribution report data for lines of business you own or have been
+      granted access to by the owner or owners of other lines of business
+    isEnabled: 0
+  - permissionName: business_management
+    description: The business_management permission allows your app to read and write
+      with the Business Manager API
+    isEnabled: 0
+  - permissionName: catalog_management
+    description: The catalog_management permission allows your app to create, read,
+      update and delete business-owned product catalogs that the user is an admin
+      of
+    isEnabled: 0
+  - permissionName: gaming_user_locale
+    description: The gaming_user_locale permission allows your app to get a user's
+      preferred language while the user plays a game on Facebook (for example, Instant
+      Games or Cloud Gaming).
+    isEnabled: 0
+  - permissionName: groups_access_member_info
+    description: The groups_access_member_info permission allows your app to read
+      publicly available group member information like name and ID if the post author
+      has granted your app access
+    isEnabled: 0
+  - permissionName: instagram_basic
+    description: The instagram_basic permission allows your app to read an Instagram
+      account profile's info and media
+    isEnabled: 0
+  - permissionName: instagram_content_publish
+    description: The instagram_content_publish permission allows your app to create
+      organic feed photo and video posts on behalf of a business user
+    isEnabled: 0
+  - permissionName: instagram_graph_user_media
+    description: "The instagram_graph_user_media permission allows your app to read
+      the Media node, which represents an image, video, or album and the node\u2019s
+      edges"
+    isEnabled: 0
+  - permissionName: instagram_graph_user_profile
+    description: The instagram_graph_user_profile permission allows your app to read
+      the app user's profile
+    isEnabled: 0
+  - permissionName: instagram_manage_comments
+    description: The instagram_manage_comments permission allows your app to create,
+      delete and hide comments on behalf of the Instagram account linked to a Page.
+      Your app can also read and respond to public media and comments that a business
+      has been photo tagged or @mentioned in
+    isEnabled: 0
+  - permissionName: instagram_manage_insights
+    description: The instagram_manage_insights permission allows your app to get
+      access to insights for the Instagram account linked to a Facebook Page. Your
+      app can also discover and read the profile info and media of other business
+      profiles
+    isEnabled: 0
+  - permissionName: instagram_manage_messages
+    description: The instagram_manage_messages permission allows business users to
+      read and respond to Instagram Direct messages
+    isEnabled: 0
+  - permissionName: instagram_shopping_tag_products
+    description: The instagram_shopping_tag_products permission allows an app to
+      tag Instagram media with product tags and appeal product rejections
+    isEnabled: 0
+  - permissionName: leads_retrieval
+    description: The leads_retrieval permission allows your app to retrieve and read
+      all information captured by a lead ads form associated with an ad created in
+      Ads Manager or the Marketing API
+    isEnabled: 0
+  - permissionName: manage_fundraisers
+    description: The manage_fundraisers permission allows an app to create, update,
+      and read a fundraiser and its donations on behalf of a user
+    isEnabled: 0
+  - permissionName: pages_events
+    description: The page_events permissions allows your app permission to log events
+      on behalf of Facebook Pages administered by people using your app and to send
+      those events to Facebook for ads targeting, optimization and reporting
+    isEnabled: 0
+  - permissionName: pages_manage_ads
+    description: The pages_manage_ads permission allows your app to manage ads associated
+      with the Page
+    isEnabled: 0
+  - permissionName: pages_manage_cta
+    description: The pages_manage_cta permission allows your app to carry out POST
+      and DELETE functions on endpoints used to manage call-to-action buttons on
+      a Facebook Page.
+    isEnabled: 0
+  - permissionName: pages_manage_instant_articles
+    description: The pages_manage_instant_articles permission allows your app to
+      manage Instant Articles on behalf of Facebook Pages administered by people
+      using your app
+    isEnabled: 0
+  - permissionName: pages_manage_engagement
+    description: The pages_manage_engagement permission allows your app to create,
+      edit and delete comments posted on the Page
+    isEnabled: 0
+  - permissionName: pages_manage_metadata
+    description: The pages_manage_metadata permission allows your app to subscribe
+      and receive webhooks about activity on the Page, and to update settings on
+      the Page
+    isEnabled: 0
+  - permissionName: pages_manage_posts
+    description: The pages_manage_posts permission allows your app to create, edit
+      and delete your Page posts
+    isEnabled: 0
+  - permissionName: pages_messaging
+    description: The pages_messaging permission allows your app to manage and access
+      Page conversations in Messenger
+    isEnabled: 0
+  - permissionName: pages_read_engagement
+    description: The pages_read_engagement permission allows your app to read content
+      (posts, photos, videos, events) posted by the Page, read followers data (including
+      name, PSID), and profile picture, and read metadata and other insights about
+      the Page
+    isEnabled: 0
+  - permissionName: pages_read_user_content
+    description: The pages_read_user_content permission allows your app to read user
+      generated content on the Page, such as posts, comments, and ratings by users
+      or other Pages, and to delete user comments on Page posts
+    isEnabled: 0
+  - permissionName: pages_show_list
+    description: The pages_show_list permission allows your app to access the list
+      of Pages a person manages
+    isEnabled: 0
+  - permissionName: pages_user_gender
+    description: The pages_user_gender permission allows your app to access a user's
+      gender through the Page your app is connected to
+    isEnabled: 0
+  - permissionName: pages_user_locale
+    description: The pages_user_locale permission allows your app to access a user's
+      locale through the Page your app is connected to
+    isEnabled: 0
+  - permissionName: pages_user_timezone
+    description: The pages_user_timezone permission grants your app access to a user's
+      time zone through the Page your app is connected to
+    isEnabled: 0
+  - permissionName: private_computation_access
+    description: The private_computation_access permission allows an app to access
+      the Meta Private Computation products
+    isEnabled: 0
+  - permissionName: publish_to_groups
+    description: The publish_to_groups permission allows your app to post content
+      into a Group on behalf of a person if they've granted your app access
+    isEnabled: 0
+  - permissionName: publish_video
+    description: The publish_video permission allows your app to publish live videos
+      to an app user's timeline, group, event or Page
+    isEnabled: 0
+  - permissionName: read_insights
+    description: The read_insights permission allows your app to read the Insights
+      data for Pages, apps and web domains the person owns
+    isEnabled: 0
+  - permissionName: user_age_range
+    description: The user_age_range permission allows your app to access a person's
+      age range as listed in their Facebook profile
+    isEnabled: 0
+  - permissionName: user_birthday
+    description: The user_birthday permission allows your app to read a person's
+      birthday as listed in their Facebook profile
+    isEnabled: 0
+  - permissionName: user_friends
+    description: The user_friends permission allows your app to get a list of a person's
+      friends using that app
+    isEnabled: 0
+  - permissionName: user_gender
+    description: The user_gender permission allows your app to read a person's gender
+      as listed in their Facebook profile
+    isEnabled: 0
+  - permissionName: user_hometown
+    description: The user_hometown permission allows your app to read a person's
+      hometown location from their Facebook profile
+    isEnabled: 0
+  - permissionName: user_likes
+    description: The user_likes permission allows your app to read a list of all
+      Facebook Pages that a user has liked
+    isEnabled: 0
+  - permissionName: user_link
+    description: The user_link permission allows your app to access the Facebook
+      profile URL of the person using your app
+    isEnabled: 0
+  - permissionName: user_location
+    description: The user_location permission allows your app to read the city name
+      as listed in the location field of a person's Facebook profile
+    isEnabled: 0
+  - permissionName: user_messenger_contact
+    description: The user_messenger_contact permission allows a business to contact
+      a person via Messenger upon their approval or initiation of a chat thread with
+      the business's Page
+    isEnabled: 0
+  - permissionName: user_photos
+    description: The user_photos permission allows your app to read the photos a
+      person has uploaded to Facebook
+    isEnabled: 0
+  - permissionName: user_posts
+    description: The user_posts permission allows your app to access the posts that
+      a user has made on their timeline
+    isEnabled: 0
+  - permissionName: user_videos
+    description: The user_videos permission allows your app to read a list of videos
+      uploaded by a person
+    isEnabled: 0
+  - permissionName: whatsapp_business_management
+    description: The whatsapp_business_management permission allows your app to read
+      and/or manage WhatsApp business assets you own or have been granted access
+      to by other businesses through this permission. These business assets include
+      WhatsApp business accounts, phone numbers, message templates, QR codes and
+      their associated messages, and webhook subscriptions
+    isEnabled: 0
+  - permissionName: whatsapp_business_messaging
+    description: The whatsapp_business_messaging permission allows an app to send
+      WhatsApp messages to a specific phone number, upload and retrieve media from
+      messages, manage and get WhatsApp business profile information, and to register
+      those phone numbers with Meta
+    isEnabled: 0

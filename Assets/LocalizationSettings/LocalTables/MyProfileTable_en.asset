@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: MyProfileTable_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 8d908224f799c8043a6b67a30f86f801, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 11058958336
+    m_Localized: MY PROFILE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67149385728
+    m_Localized: Personal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 421152837632
+    m_Localized: My Items
+    m_Metadata:
+      m_Items: []
+  - m_Id: 497325592576
+    m_Localized: Statistics
+    m_Metadata:
+      m_Items: []
+  - m_Id: 594931240960
+    m_Localized: EDIT PROFILE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2183209308160
+    m_Localized: India
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2229640253440
+    m_Localized: Japan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5238025768960
+    m_Localized: Not Subscribed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6218683404288
+    m_Localized: Bought Items
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6853533257728
+    m_Localized: 'Total Game Played : '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7265917227008
+    m_Localized: 'King % (from total games) : '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7366043652096
+    m_Localized: 'King count : '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7416270442496
+    m_Localized: 'Sub-King count : '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7480397156352
+    m_Localized: "Sub\u2013Kouz Count : "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7554850246656
+    m_Localized: 'Kouz count : '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8339793268736
+    m_Localized: UPLOAD FROM GALLERY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8680605634560
+    m_Localized: BOUGHT ITEMS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14554434785280
+    m_Localized: "WATER SPRAY \n(ACTION)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14673183920128
+    m_Localized: 'FLOWER
+
+      (GIFT)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15205524983808
+    m_Localized: UPDATE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15312119025664
+    m_Localized: Your profile has been updated successfully.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51765464341807104
+    m_Localized: Phone Number
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51766993043980288
+    m_Localized: An OTP has been sent to your registered Phone Number. Please enter
+      the OTP to continue.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767458578169856
+    m_Localized: NO ITEM PURCHASED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 78945070291001344
+    m_Localized: 966
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81556425540018176
+    m_Localized: +
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

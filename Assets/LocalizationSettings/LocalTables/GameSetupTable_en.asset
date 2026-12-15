@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: GameSetupTable_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 4dbcb67b225926148a50d4fb8964e60b, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 38334517248
+    m_Localized: GAME SETUP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 178793369600
+    m_Localized: SELECT TABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 243821858816
+    m_Localized: Table 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 360821968896
+    m_Localized: Entry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 575436115968
+    m_Localized: Prize
+    m_Metadata:
+      m_Items: []
+  - m_Id: 610034929664
+    m_Localized: GAME FILTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 703446274048
+    m_Localized: Full Game (13 normal and 5 color rounds)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 775424724992
+    m_Localized: Mini Game (13 Normal)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 837294903296
+    m_Localized: Micro Game (8 Normal)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 886619918336
+    m_Localized: TIMER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 951849734144
+    m_Localized: Seconds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1493384712192
+    m_Localized: START GAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51411296330579968
+    m_Localized: GAME TYPE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51411943411023872
+    m_Localized: Full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51411979779833856
+    m_Localized: Micro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51412019881574400
+    m_Localized: Mini
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

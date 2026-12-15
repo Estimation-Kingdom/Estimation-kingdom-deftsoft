@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: b083c395f63c9234b8959e33ece21bb7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - facebookSettings: {fileID: 11400000, guid: c59bcc8634e77c248a1557a1f458042a, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

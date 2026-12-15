@@ -1,0 +1,467 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: MainMenuTable_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: cd1c24299aa0dfc48918e5e3fad723d9, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 7435079680
+    m_Localized: "PLAY \nOFFLINE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8830711386112
+    m_Localized: 'PLAY
+
+      ONLINE'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12521224949760
+    m_Localized: 'PLAY WITH
+
+      FRIENDS'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12651076407296
+    m_Localized: 'DIAMOND
+
+      TABLE'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12858346328064
+    m_Localized: Sam Smith
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14290172661760
+    m_Localized: 'XP Score : 5'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15038210002944
+    m_Localized: Coins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15080681525248
+    m_Localized: Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15201443926016
+    m_Localized: Gifts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15260197736448
+    m_Localized: Actions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15306171502592
+    m_Localized: Audio Clips
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15373443944448
+    m_Localized: Cards Shape
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17302182055936
+    m_Localized: 100 Coins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18649895817216
+    m_Localized: Buy Item for $5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20567963619328
+    m_Localized: Add Friends
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20663895740416
+    m_Localized: My Friends
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20800059625472
+    m_Localized: Friend Requests
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20874483355648
+    m_Localized: Invite Friends
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20993295405056
+    m_Localized: Unfriend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24201564672000
+    m_Localized: Accept
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25489144696832
+    m_Localized: Reject
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25811934138368
+    m_Localized: Invite your friends to play the game!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27136998658048
+    m_Localized: Invite Friends
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28597023297536
+    m_Localized: Overall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28946991828992
+    m_Localized: Daily
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29041103622144
+    m_Localized: Weekly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29098586558464
+    m_Localized: Monthly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29180190937088
+    m_Localized: Yearly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32084830343168
+    m_Localized: Change Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32169781776384
+    m_Localized: Contact Us
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32248500473856
+    m_Localized: Terms & Conditions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32360748437504
+    m_Localized: About Us
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32685647613952
+    m_Localized: How To Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32765238726656
+    m_Localized: Change Card Shape
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32838655823872
+    m_Localized: Card Arrangement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37178116296704
+    m_Localized: Audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37562574589952
+    m_Localized: Sound Effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37785476681728
+    m_Localized: Background Sound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37865906655232
+    m_Localized: Language Switch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38151953993728
+    m_Localized: QUIT GAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38512265678848
+    m_Localized: LOGOUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38794080964608
+    m_Localized: DELETE ACCOUNT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39383569420288
+    m_Localized: 'SOCIAL MEDIA '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39838739484672
+    m_Localized: VERIFICATION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40075021406208
+    m_Localized: A verification link has been sent to the registered Email ID, please
+      verify.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40398016368640
+    m_Localized: OK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41028273459200
+    m_Localized: BUY VIP SUBSRIPTION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41106685972480
+    m_Localized: 'REMOVE
+
+      ADS'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46419803787264
+    m_Localized: 'GET 1000
+
+      EXTRA COINS'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47050790686720
+    m_Localized: 'JOIN DIAMOND
+
+      TABLE'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47233964331008
+    m_Localized: SUBSCRIBE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48826554142720
+    m_Localized: 'Contrary to popular belief, Lorem Ipsum is not simply random text.
+      It has roots in a piece of classical Latin literature from 45 BC, making it
+      over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney
+      College in Virginia, looked up one of the more obscure Latin words, consectetur,
+      from a Lorem Ipsum passage, and going through the cites of the word in classical
+      literature, discovered the undoubtable source. Lorem Ipsum comes from sections
+      1.10.32 and 1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes of Good
+      and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory
+      of ethics, very popular during the Renaissance. The first line of Lorem Ipsum,
+      "Lorem ipsum dolor sit amet..", comes from a line in section 1.10.32.
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48961006751744
+    m_Localized: 'Follow link to webpage
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52499808145408
+    m_Localized: Follow link to webpage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122929558474752
+    m_Localized: Buy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 124958821470208
+    m_Localized: 50 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129691900596224
+    m_Localized: Buy Item for   10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129827389198336
+    m_Localized: Buy Item for   20
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130454144045056
+    m_Localized: FLOWERS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130758755373056
+    m_Localized: JUICE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130806880817152
+    m_Localized: COFFEE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130959410876416
+    m_Localized: SODA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131049001209856
+    m_Localized: WATER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133290768617472
+    m_Localized: BOMB EXPLOSION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133383110414336
+    m_Localized: GUN SHOTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133465587208192
+    m_Localized: WATER SPRAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133562861506560
+    m_Localized: THROW TOMATOES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133720030466048
+    m_Localized: THROW EGG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 134558828351488
+    m_Localized: Audio 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137834198093824
+    m_Localized: Invite Friends
+    m_Metadata:
+      m_Items: []
+  - m_Id: 151012441214976
+    m_Localized: Your password has been restored sucessfully.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 151277953241088
+    m_Localized: RESTORE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236860364541952
+    m_Localized: Unsend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3664543291691008
+    m_Localized: '>'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3671840243994624
+    m_Localized: Search Players
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7703297845252096
+    m_Localized: Unfriend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8046399919378432
+    m_Localized: UPDATE PROFILE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8326709361922048
+    m_Localized: Not Subscribed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9062049144000512
+    m_Localized: No Users Found!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9062201950883840
+    m_Localized: No Friends Yet!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9062700775264256
+    m_Localized: No Friend Requests Yet!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52173504761167872
+    m_Localized: Default Card
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52180110181793792
+    m_Localized: Buy items for
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52182827319033856
+    m_Localized: BURJ KHALIFA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52183044349100032
+    m_Localized: STATUE OF LIBERTY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52183298591031296
+    m_Localized: BIG BEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52183374587625472
+    m_Localized: EIFFEL TOWER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52183540312965120
+    m_Localized: TAJ MAHAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52183642633011200
+    m_Localized: COLOSSEUM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52183776938819584
+    m_Localized: PYRAMIDS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52183884614991872
+    m_Localized: RED DIAMOND
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52184078358282240
+    m_Localized: 'YELLOW DIAMOND '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52184093524885504
+    m_Localized: BLUE DIAMAOND
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53258250597564416
+    m_Localized: NO INTERNET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53260441110577152
+    m_Localized: INVITATION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53260515504947200
+    m_Localized: JOIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53329149027811328
+    m_Localized: No score has been calculated yet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53329576775516160
+    m_Localized: 'Audio Box is empty.
+
+      Buy audios items from shop.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53329980431138816
+    m_Localized: 'Action Box is empty.
+
+      Buy actions items from shop.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53329649852874752
+    m_Localized: 'GIift Box is empty.
+
+      Buy gift items from shop.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53362307408461824
+    m_Localized: R. No.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53620827903098880
+    m_Localized: You have been invited to join the room!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53623657477046272
+    m_Localized: Invitation Sent !
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

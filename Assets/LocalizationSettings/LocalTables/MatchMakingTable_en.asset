@@ -1,0 +1,212 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: MatchMakingTable_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 901ffa991ed45334db3a208b3a0657c5, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1211639092536410114
+  m_TableData:
+  - m_Id: 29656502272
+    m_Localized: MATCH MAKING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 241393356800
+    m_Localized: User 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329343717376
+    m_Localized: User 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 418225213440
+    m_Localized: User 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 483148845056
+    m_Localized: '*this text will change accordingly to the game modes*'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 581568188416
+    m_Localized: 'Time Left : '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4199086876676096
+    m_Localized: DASH CALL?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4199851510878208
+    m_Localized: CALL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4200552261636096
+    m_Localized: PASS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4201204295553024
+    m_Localized: Send Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4201328480505856
+    m_Localized: Send Gift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4201559129477120
+    m_Localized: Send Actions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4201706127249408
+    m_Localized: Send Audio Clip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4201894539579392
+    m_Localized: Add Friend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4202404663414784
+    m_Localized: SEND MESSAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4202632934215680
+    m_Localized: Type your message...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4203257751293952
+    m_Localized: SEND GIFTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4203989342769152
+    m_Localized: SEND ACTIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4204694925365248
+    m_Localized: SEND AUDIO CLIPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4205333638172672
+    m_Localized: GAME RESULT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4205614073532416
+    m_Localized: HOME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4205872274886656
+    m_Localized: 400 Coins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4211410832347136
+    m_Localized: Points:99
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4211788411981824
+    m_Localized: Points:70
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4211944310067200
+    m_Localized: Points:60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4211946159755264
+    m_Localized: Points:50
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4212711695732736
+    m_Localized: KOUZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4212886413660160
+    m_Localized: SUB-KOUZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4213275213058048
+    m_Localized: SUB-KING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4213557976256512
+    m_Localized: KING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4216846402867200
+    m_Localized: SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4217087390797824
+    m_Localized: Sound Effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4217316903112704
+    m_Localized: Background Sound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4217914473992192
+    m_Localized: EXIT GAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4220617224769536
+    m_Localized: Are you sure you want to exit the game?
+    m_Metadata:
+      m_Items:
+      - rid: 1211639092536410114
+  - m_Id: 4225135475838976
+    m_Localized: SHARE ROOM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4241515520610304
+    m_Localized: 'Your password has been changed successfully,
+
+      please login
+      again to continue.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52044082376736768
+    m_Localized: Finding Players...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52045046965993472
+    m_Localized: Are you sure you want to exit the match making?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53924304671866880
+    m_Localized: YOU WON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53929024203390976
+    m_Localized: CONFIRM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53929089802305536
+    m_Localized: Rounds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53941570801106944
+    m_Localized: PASS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53941615667576832
+    m_Localized: CONFIRM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53941654964011008
+    m_Localized: CALL
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1211639092536410114
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 00506a06a1fe0e00

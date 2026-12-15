@@ -1,0 +1,208 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: MatchMakingTable Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: MatchMakingTable
+  m_TableCollectionNameGuidString: 901ffa991ed45334db3a208b3a0657c5
+  m_Entries:
+  - m_Id: 29656502272
+    m_Key: match_making
+    m_Metadata:
+      m_Items: []
+  - m_Id: 241393356800
+    m_Key: user 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329343717376
+    m_Key: user 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 418225213440
+    m_Key: user 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 483148845056
+    m_Key: game_mode_text_change_message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 581568188416
+    m_Key: time_left
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4199086876676096
+    m_Key: dash_call
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4199851510878208
+    m_Key: call
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4200552261636096
+    m_Key: passs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4201204295553024
+    m_Key: send_message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4201328480505856
+    m_Key: send_gift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4201559129477120
+    m_Key: send_actions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4201706127249408
+    m_Key: send_audio_clip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4201894539579392
+    m_Key: add_friend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4202404663414784
+    m_Key: Send_message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4202632934215680
+    m_Key: type_your_message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4203257751293952
+    m_Key: Send_gifts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4203989342769152
+    m_Key: Send_actions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4204694925365248
+    m_Key: Send_audio_clips
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4205333638172672
+    m_Key: Game_result
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4205614073532416
+    m_Key: home
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4205872274886656
+    m_Key: 400_coins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4211410832347136
+    m_Key: points_99
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4211788411981824
+    m_Key: points_70
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4211944310067200
+    m_Key: points_60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4211946159755264
+    m_Key: points_50
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4212711695732736
+    m_Key: kouz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4212886413660160
+    m_Key: sub_kouz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4213275213058048
+    m_Key: sub_king
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4213557976256512
+    m_Key: kingg
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4216846402867200
+    m_Key: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4217087390797824
+    m_Key: sound_effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4217316903112704
+    m_Key: background_sound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4217914473992192
+    m_Key: exit_game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4220617224769536
+    m_Key: exit_game_message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4225135475838976
+    m_Key: Share_room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4241515520610304
+    m_Key: change_password_message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52044082376736768
+    m_Key: finding_Players
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52045046965993472
+    m_Key: info_matchMaking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53924304671866880
+    m_Key: won
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53929024203390976
+    m_Key: confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53929089802305536
+    m_Key: rounds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53941570801106944
+    m_Key: pass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53941615667576832
+    m_Key: confir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53941654964011008
+    m_Key: cal
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5197256796930310383
+  references:
+    version: 2
+    RefIds:
+    - rid: 5197256796930310383
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1716654461149

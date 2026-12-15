@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: MyProfileTable Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: MyProfileTable
+  m_TableCollectionNameGuidString: 8d908224f799c8043a6b67a30f86f801
+  m_Entries:
+  - m_Id: 14554434785280
+    m_Key: water_spray_action
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8339793268736
+    m_Key: upload_from_gallery
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15205524983808
+    m_Key: update
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6853533257728
+    m_Key: total_game_played
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7480397156352
+    m_Key: sub_kouz_count
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7416270442496
+    m_Key: sub_king_count
+    m_Metadata:
+      m_Items: []
+  - m_Id: 497325592576
+    m_Key: stastistics
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15312119025664
+    m_Key: profile_updated_success_message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67149385728
+    m_Key: personal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5238025768960
+    m_Key: not_subscribed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11058958336
+    m_Key: myprofile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 421152837632
+    m_Key: myitems
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7554850246656
+    m_Key: kouz_count
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7265917227008
+    m_Key: king_from_total_games
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7366043652096
+    m_Key: king_count
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2229640253440
+    m_Key: japan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2183209308160
+    m_Key: india
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14673183920128
+    m_Key: flower_gift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 594931240960
+    m_Key: edit_profile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8680605634560
+    m_Key: BOUGHT_ITEMS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6218683404288
+    m_Key: bought_items
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51765464341807104
+    m_Key: phone_Number
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51766993043980288
+    m_Key: otp_phoneNumber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767458578169856
+    m_Key: no_item_purchased
+    m_Metadata:
+      m_Items: []
+  - m_Id: 78945070291001344
+    m_Key: Country_Code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81556425540018176
+    m_Key: Plus_Sign
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5197256848133062658
+  references:
+    version: 2
+    RefIds:
+    - rid: 5197256848133062658
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1716814326329

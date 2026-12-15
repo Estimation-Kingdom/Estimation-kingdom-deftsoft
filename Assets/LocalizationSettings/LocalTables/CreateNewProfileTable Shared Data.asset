@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: CreateNewProfileTable Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: CreateNewProfileTable
+  m_TableCollectionNameGuidString: b266b5ec07810894fb68ec6c1c5f3b66
+  m_Entries:
+  - m_Id: 6826905600
+    m_Key: create_new_profile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 930500726784
+    m_Key: create_profile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1254032560128
+    m_Key: date_of_birth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1428444303360
+    m_Key: full_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1758456336384
+    m_Key: select_country
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2460985479168
+    m_Key: month
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2581848543232
+    m_Key: year
+    m_Metadata:
+      m_Items: []
+  - m_Id: 163387366068224
+    m_Key: day
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169787962052608
+    m_Key: january
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170308286435328
+    m_Key: ferburary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170393686659072
+    m_Key: march
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170464985632768
+    m_Key: april
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170519947792384
+    m_Key: may
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170564206088192
+    m_Key: june
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170640307539968
+    m_Key: july
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170704463613952
+    m_Key: august
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170785367543808
+    m_Key: september
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170932835078144
+    m_Key: october
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170987998564352
+    m_Key: november
+    m_Metadata:
+      m_Items: []
+  - m_Id: 171054838992896
+    m_Key: december
+    m_Metadata:
+      m_Items: []
+  - m_Id: 175685509992448
+    m_Key: terms_and_conditions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 175981053235200
+    m_Key: terms_and_conditions_message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 176192924307456
+    m_Key: agree
+    m_Metadata:
+      m_Items: []
+  - m_Id: 176325124575232
+    m_Key: deny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 106793905088466944
+    m_Key: name
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5197256849713266723
+  references:
+    version: 2
+    RefIds:
+    - rid: 5197256849713266723
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1716833011738

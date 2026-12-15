@@ -1,0 +1,444 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: MainMenuTable Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: MainMenuTable
+  m_TableCollectionNameGuidString: cd1c24299aa0dfc48918e5e3fad723d9
+  m_Entries:
+  - m_Id: 7435079680
+    m_Key: play_offline
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8830711386112
+    m_Key: play_online
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12521224949760
+    m_Key: play_with_friends
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12651076407296
+    m_Key: diamond_table
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12858346328064
+    m_Key: sam_smith
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14290172661760
+    m_Key: xp_score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15038210002944
+    m_Key: coins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15080681525248
+    m_Key: diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15201443926016
+    m_Key: gifts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15260197736448
+    m_Key: actions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15306171502592
+    m_Key: audio_clips
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15373443944448
+    m_Key: cards_skins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17302182055936
+    m_Key: coins_100
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18649895817216
+    m_Key: buy_item_for_$
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20567963619328
+    m_Key: add_friends
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20663895740416
+    m_Key: my_freinds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20800059625472
+    m_Key: friends_requests
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20874483355648
+    m_Key: invite_friends
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20993295405056
+    m_Key: unfriend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24201564672000
+    m_Key: accept
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25489144696832
+    m_Key: reject
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25811934138368
+    m_Key: invite_friends_message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27136998658048
+    m_Key: invite_friend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28597023297536
+    m_Key: overall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28946991828992
+    m_Key: daily
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29041103622144
+    m_Key: weekly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29098586558464
+    m_Key: monthly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29180190937088
+    m_Key: yearly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32084830343168
+    m_Key: change_password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32169781776384
+    m_Key: contact_us
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32248500473856
+    m_Key: terms_and_conditions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32360748437504
+    m_Key: about_us
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32685647613952
+    m_Key: how_to_play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32765238726656
+    m_Key: change_card_skin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32838655823872
+    m_Key: card_arrangement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37178116296704
+    m_Key: audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37562574589952
+    m_Key: sound_effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37785476681728
+    m_Key: background_sound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37865906655232
+    m_Key: language_switch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38151953993728
+    m_Key: quit_game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38512265678848
+    m_Key: logout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38794080964608
+    m_Key: delete_account
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39383569420288
+    m_Key: social_media_handles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39838739484672
+    m_Key: verification
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40075021406208
+    m_Key: verification_information_message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40398016368640
+    m_Key: ok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41028273459200
+    m_Key: buy_vip_subscription
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41106685972480
+    m_Key: remove_ads
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46419803787264
+    m_Key: get_extra_coins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47050790686720
+    m_Key: join_diamond_table
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47233964331008
+    m_Key: subscribe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48826554142720
+    m_Key: contact_us_message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48961006751744
+    m_Key: about_us_message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52499808145408
+    m_Key: how_to_play_message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122929558474752
+    m_Key: buy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 124958821470208
+    m_Key: diamonds_50
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129691900596224
+    m_Key: buy_item_for_gifts_10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129827389198336
+    m_Key: buy_item_for_gifts_20
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130454144045056
+    m_Key: flowers_gift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130758755373056
+    m_Key: juice_gift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130806880817152
+    m_Key: coffee_gift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130959410876416
+    m_Key: soda_gift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131049001209856
+    m_Key: water_gift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133290768617472
+    m_Key: bomb_explosion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133383110414336
+    m_Key: gunshots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133465587208192
+    m_Key: waterspray
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133562861506560
+    m_Key: tomatoes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133720030466048
+    m_Key: throwegg
+    m_Metadata:
+      m_Items: []
+  - m_Id: 134558828351488
+    m_Key: audio_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137834198093824
+    m_Key: INVITEFRIENDS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 151012441214976
+    m_Key: restore_password_message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 151277953241088
+    m_Key: restore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236860364541952
+    m_Key: unsend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3664543291691008
+    m_Key: '>'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3671840243994624
+    m_Key: Search_players
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7703297845252096
+    m_Key: un_friend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8046399919378432
+    m_Key: update_profile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8326709361922048
+    m_Key: subscribe_not
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9062049144000512
+    m_Key: nousers_found
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9062201950883840
+    m_Key: nofriends_yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9062700775264256
+    m_Key: nofriends_request_yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52173504761167872
+    m_Key: default_card
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52180110181793792
+    m_Key: buy_items_for
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52182827319033856
+    m_Key: burj_Khalifa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52183044349100032
+    m_Key: statue_of_liberty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52183298591031296
+    m_Key: big_ben
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52183374587625472
+    m_Key: eiffel_tower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52183540312965120
+    m_Key: taj_Mahal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52183642633011200
+    m_Key: colosseum
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52183776938819584
+    m_Key: pyramids
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52183884614991872
+    m_Key: red_Diamond
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52184078358282240
+    m_Key: yellow_Diamond
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52184093524885504
+    m_Key: blue_diamond
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53258250597564416
+    m_Key: no_internet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53260441110577152
+    m_Key: invitation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53260515504947200
+    m_Key: join
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53329149027811328
+    m_Key: no_score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53329576775516160
+    m_Key: audio_validation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53329649852874752
+    m_Key: gift_Validation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53329962219470848
+    m_Key: New Entry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53329980431138816
+    m_Key: action_validation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53362307408461824
+    m_Key: round_no
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53620827903098880
+    m_Key: room_invi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53623657477046272
+    m_Key: sent_invi
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5197256840857255954
+  references:
+    version: 2
+    RefIds:
+    - rid: 5197256840857255954
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1716796675546

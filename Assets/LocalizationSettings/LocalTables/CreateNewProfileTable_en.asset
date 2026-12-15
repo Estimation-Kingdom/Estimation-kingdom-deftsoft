@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: CreateNewProfileTable_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: b266b5ec07810894fb68ec6c1c5f3b66, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 6826905600
+    m_Localized: CREATE NEW PROFILE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 930500726784
+    m_Localized: CREATE PROFILE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1254032560128
+    m_Localized: Date of Birth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1428444303360
+    m_Localized: Full Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1758456336384
+    m_Localized: Select Country
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2460985479168
+    m_Localized: Month
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2581848543232
+    m_Localized: Year
+    m_Metadata:
+      m_Items: []
+  - m_Id: 163387366068224
+    m_Localized: Day
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169787962052608
+    m_Localized: January
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170308286435328
+    m_Localized: Ferburary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170393686659072
+    m_Localized: March
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170464985632768
+    m_Localized: April
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170519947792384
+    m_Localized: May
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170564206088192
+    m_Localized: June
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170640307539968
+    m_Localized: July
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170704463613952
+    m_Localized: August
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170785367543808
+    m_Localized: September
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170932835078144
+    m_Localized: October
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170987998564352
+    m_Localized: November
+    m_Metadata:
+      m_Items: []
+  - m_Id: 171054838992896
+    m_Localized: December
+    m_Metadata:
+      m_Items: []
+  - m_Id: 175685509992448
+    m_Localized: Terms And Conditions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 175981053235200
+    m_Localized: 'By creating a profile you agree to the
+
+      terms & conditions.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 176192924307456
+    m_Localized: AGREE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 176325124575232
+    m_Localized: DENY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 106793905088466944
+    m_Localized: Name
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

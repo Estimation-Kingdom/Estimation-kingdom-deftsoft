@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-Arabic (ar)
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-String-Tables-Arabic (ar)
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 1501142ce4542e840a975138e4ea7470
+  m_SerializeEntries:
+  - m_GUID: faf3d42c273085245b96c306ada788d1
+    m_Address: MyProfileTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d40258a4788db84898ac9d780557cc5
+    m_Address: CreateRoomTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 270525c7fdde48c4e911229958ac054e
+    m_Address: NotificationsTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6bcbf9c66569db0478e95cbb4245817c
+    m_Address: MatchMakingTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 46cb87cc79d56954ea7571ced3276f9e
+    m_Address: RestorePassTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f8a1b9654307a84aa9b7e467c1f81c4
+    m_Address: JoinRoomTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad66e0941e983284e9fca51e8d6259ce
+    m_Address: RegisterTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe5a8534ccd43af47ac2f7da2b7d195c
+    m_Address: LoginTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1ecf79a82a0e42448effc8b68b415a6
+    m_Address: ForgotPassTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55a2d0948536c5046ae7bf876055ffca
+    m_Address: CreateNewProfileTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0f04700abddc76b4fb7ac5e6ed795fca
+    m_Address: LogoutTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a066fdca0a44ba4e8d14f606bf9fb18
+    m_Address: PlayWithFriendsTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a9d5c1c2b011c8845897e565b138ef63
+    m_Address: DeleteAccountTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8d9d66a104c5afa48b86e93d8b10d2f7
+    m_Address: SelectLanguageTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b42d63fc0834bbc4f82e72be1a6c9bb8
+    m_Address: ShareRoomTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d38141f517f67d94cabc6a7f7c4d8ec3
+    m_Address: GameSetupTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1c884193778c63e49a4a2155f55e6542
+    m_Address: GameTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0d09b233aadf4d4d92b6e4fdbb8f4bb
+    m_Address: CardTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: deee17734ad7cc847a368366520bb0b8
+    m_Address: RegisterWithEmailTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 34e78f5c9c4db684cad1f6e926027a4d
+    m_Address: MainMenuTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f4c20280a8b86944b429f88eeb2d8a6
+    m_Address: ChangePasswordTable_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d4c485eb07ab59443be58d37aa3b85eb
+    m_Address: Loading_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3b62b2a417fe3a4b8e0f711502c62e5
+    m_Address: Store_Table_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 876ff5bd7eff0844eae85dcf0f954a16
+    m_Address: GamePlay_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 60de682d0bf830143962811828110c69
+    m_Address: Bought Items_ar
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: e1bdb859f8b176548af4008dc2b83475, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: f78838944d694b04e943a3ff01cf2aea, type: 2}
+    - {fileID: 11400000, guid: 928b2d015366433419468b68c5584cb6, type: 2}

@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Bought Items Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: Bought Items
+  m_TableCollectionNameGuidString: 80f42b40adda07e44a036cf9138002f3
+  m_Entries:
+  - m_Id: 7654211584
+    m_Key: flower_gift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 98452504576
+    m_Key: juice_gift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 221064593408
+    m_Key: coffee_gift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325385322496
+    m_Key: sode_gift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 441076809728
+    m_Key: water_gift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 541354229760
+    m_Key: egg_action
+    m_Metadata:
+      m_Items: []
+  - m_Id: 758438821888
+    m_Key: tomatoes_action
+    m_Metadata:
+      m_Items: []
+  - m_Id: 949900410880
+    m_Key: water_spracy_action
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1050123304960
+    m_Key: gun_action
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1179714715648
+    m_Key: bomb_action
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293699121152
+    m_Key: audio1_audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1377719418880
+    m_Key: audio2_audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1386477125632
+    m_Key: audio3_audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1396413431808
+    m_Key: audio4_audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1458287804416
+    m_Key: audio5_audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17033524715888640
+    m_Key: audio6_audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17033705842712576
+    m_Key: audio7_audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17033844418322432
+    m_Key: audio8_audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17033939209592832
+    m_Key: audio9_audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17034041617719296
+    m_Key: audio10_audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17034141307936768
+    m_Key: audio11_audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17034221033267200
+    m_Key: audio12_audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17034311160471552
+    m_Key: audio13_audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17034393968615424
+    m_Key: audio14_audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17034484133568512
+    m_Key: audio15_audio
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1211639207507525636
+  references:
+    version: 2
+    RefIds:
+    - rid: 1211639207507525636
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1729508262647

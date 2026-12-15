@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: LogoutTable_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 51034a6b56573ab4a82c1128f297e4d2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 82253074432
+    m_Localized: Are you sure, you want to logout your account?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 263979683840
+    m_Localized: LOGOUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 746400141312
+    m_Localized: YES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 808702332928
+    m_Localized: NO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1593880236032
+    m_Localized: 'Contrary to popular belief, Lorem Ipsum is not simply random text.
+      It has roots in a piece of classical Latin literature from 45 BC, making it
+      over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney
+      College in Virginia, looked up one of the more obscure Latin words, consectetur,
+      from a Lorem Ipsum passage, and going through the cites of the word in classical
+      literature, discovered the undoubtable source. Lorem Ipsum comes from sections
+      1.10.32 and 1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes of Good
+      and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory
+      of ethics, very popular during the Renaissance. The first line of Lorem Ipsum,
+      "Lorem ipsum dolor sit amet..", comes from a line in section 1.10.32.
+
+'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

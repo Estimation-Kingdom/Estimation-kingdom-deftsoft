@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Assets-Shared
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-Assets-Shared
+  m_Data:
+    m_SerializedData: []
+  m_GUID: dce896698aee0624bb57b907256cac30
+  m_SerializeEntries:
+  - m_GUID: 8d908224f799c8043a6b67a30f86f801
+    m_Address: Assets/LocalizationSettings/LocalTables/MyProfileTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 67002d0d4af0cb34faf52ed6322b16b1
+    m_Address: Assets/LocalizationSettings/LocalTables/CreateRoomTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a2e90d05395844c478ed7352d69dfb7b
+    m_Address: Assets/LocalizationSettings/LocalTables/NotificationsTable Shared
+      Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 901ffa991ed45334db3a208b3a0657c5
+    m_Address: Assets/LocalizationSettings/LocalTables/MatchMakingTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5bbefda5302a5224d94300be957e3193
+    m_Address: Assets/LocalizationSettings/LocalTables/RestorePassTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f171d95b09ee0f2498b44ace199a7119
+    m_Address: Assets/LocalizationSettings/LocalTables/JoinRoomTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 16dc3070d3520514992f5d4f317c9953
+    m_Address: Assets/LocalizationSettings/LocalTables/RegisterTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 384551d13d8b6d347b47d03b4d74d29a
+    m_Address: Assets/LocalizationSettings/LocalTables/LoginTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 214c8696926ab4f4bb7f570fce497ee7
+    m_Address: Assets/LocalizationSettings/LocalTables/ForgotPassTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b266b5ec07810894fb68ec6c1c5f3b66
+    m_Address: Assets/LocalizationSettings/LocalTables/CreateNewProfileTable Shared
+      Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51034a6b56573ab4a82c1128f297e4d2
+    m_Address: Assets/LocalizationSettings/LocalTables/LogoutTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56279eb21cc675643b66935736ac4db2
+    m_Address: Assets/LocalizationSettings/LocalTables/PlayWithFriendsTable Shared
+      Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: db3888d024d2f534d8a4273ba05f29d1
+    m_Address: Assets/LocalizationSettings/LocalTables/DeleteAccountTable Shared
+      Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: abaa622b42bb8b242b9804e2e238cebb
+    m_Address: Assets/LocalizationSettings/LocalTables/SelectLanguageTable Shared
+      Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8706582768536e0478b2822c084b4ae7
+    m_Address: Assets/LocalizationSettings/LocalTables/ShareRoomTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4dbcb67b225926148a50d4fb8964e60b
+    m_Address: Assets/LocalizationSettings/LocalTables/GameSetupTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 75df9d5b13552f742a9607ae419eddf7
+    m_Address: Assets/LocalizationSettings/LocalTables/GameTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e77705c51132b624680f7891e76af5dc
+    m_Address: Assets/LocalizationSettings/LocalTables/CardTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a74b001b1a4032a4dac05e9b387ef0e7
+    m_Address: Assets/LocalizationSettings/LocalTables/RegisterWithEmailTable Shared
+      Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd1c24299aa0dfc48918e5e3fad723d9
+    m_Address: Assets/LocalizationSettings/LocalTables/MainMenuTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d875e1636c59ce74f89fb0eb1ac4d874
+    m_Address: Assets/LocalizationSettings/LocalTables/ChangePasswordTable Shared
+      Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0e510dd1b40983e4a9000af322615fe4
+    m_Address: Assets/LocalizationSettings/LocalTables/Loading Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 04b2c5f83f585cc40a65f0e5e1490176
+    m_Address: Assets/LocalizationSettings/LocalTables/Store_Table Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56f717c5570ab0f4a838e63bffbe53aa
+    m_Address: Assets/LocalizationSettings/LocalTables/GamePlay Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 80f42b40adda07e44a036cf9138002f3
+    m_Address: Assets/LocalizationSettings/LocalTables/Bought Items Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: e1bdb859f8b176548af4008dc2b83475, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 3e8d2ae7a5d3d484793701057d0af112, type: 2}
+    - {fileID: 11400000, guid: ecab183acb016a341ac800b9c86e4db8, type: 2}

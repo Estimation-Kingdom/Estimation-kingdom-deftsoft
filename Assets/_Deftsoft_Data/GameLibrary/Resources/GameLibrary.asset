@@ -1,0 +1,1374 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a56be8505045f419e09655315448aa, type: 3}
+  m_Name: GameLibrary
+  m_EditorClassIdentifier: 
+  isDebuggable: 1
+  serverType: 3
+  RESTAPIProtocol: https://
+  SocketProtocol: ws://
+  localURL: 192.168.3.226:9073
+  staggingURL: 1.6.98.141:9073
+  liveURL: 1.6.98.141:9073
+  notificationPrefab: {fileID: 6718528436213653214, guid: 8c31667b53c8fad48bb0109f0efb0851, type: 3}
+  keysToBeDeleted:
+  - token
+  spriteLibrary:
+  - uniqueID: ShowPassword
+    sprite: {fileID: 21300000, guid: 17488f87a6ca71648af87ce57f9e045f, type: 3}
+  - uniqueID: HidePassword
+    sprite: {fileID: 21300000, guid: 0989ccadffbfa9e4686fce3e04241d80, type: 3}
+  - uniqueID: AudioOn
+    sprite: {fileID: 21300000, guid: 08b51a8d4a9b7f645b243d58845765ad, type: 3}
+  - uniqueID: AudioOff
+    sprite: {fileID: 21300000, guid: abc2e8ff6b5f9af408592bfbcf1bbdf9, type: 3}
+  - uniqueID: ButtonSelected
+    sprite: {fileID: 21300000, guid: 8d268a74fa7843748a4464abd84272da, type: 3}
+  - uniqueID: ButtonUnSelected
+    sprite: {fileID: 21300000, guid: 22bba9f965c194145ad71fb53e8cbcb8, type: 3}
+  - uniqueID: DefaultUser
+    sprite: {fileID: 21300000, guid: 4f10862835ed298458ed2789e0d44e13, type: 3}
+  - uniqueID: GamePlayDefaultUser
+    sprite: {fileID: 21300000, guid: a68c09cf0f4ced245ba6367b4ce0480c, type: 3}
+  - uniqueID: avatar1
+    sprite: {fileID: 21300000, guid: 2932c23db8ba54a89b93125bd56eb876, type: 3}
+  - uniqueID: avatar2
+    sprite: {fileID: 21300000, guid: 293c3d0bbf91a4185a1f4dee2a7034df, type: 3}
+  - uniqueID: avatar3
+    sprite: {fileID: 21300000, guid: a4b34560639ea4bada4a5b4f38d3532e, type: 3}
+  - uniqueID: avatar4
+    sprite: {fileID: 21300000, guid: bcd548dba20924c10b0a04ac2a8eb537, type: 3}
+  - uniqueID: avatar5
+    sprite: {fileID: 21300000, guid: b0f46541f2fa04e729f4212d30fc4650, type: 3}
+  - uniqueID: avatar6
+    sprite: {fileID: 21300000, guid: 6ee7e44e35b7e4c08a4c997ad95817db, type: 3}
+  - uniqueID: avatar7
+    sprite: {fileID: 21300000, guid: 910e7d87686b241e2914e11fe5109c50, type: 3}
+  - uniqueID: avatar8
+    sprite: {fileID: 21300000, guid: 59f260d76cf024f85a3a3d94ffa454ed, type: 3}
+  - uniqueID: default
+    sprite: {fileID: 21300000, guid: 99c988304746d414ba2a1dfb65a16a82, type: 3}
+  - uniqueID: emptyImage
+    sprite: {fileID: 21300000, guid: 915eb76a601b99741a8f45cc928af2d3, type: 3}
+  - uniqueID: CardSelectedBG
+    sprite: {fileID: 21300000, guid: d74bafd9825cef142888e4c7c676b1d9, type: 3}
+  - uniqueID: CardUnSelectedBG
+    sprite: {fileID: 21300000, guid: b41cf148eef07a641947a4725f76fee2, type: 3}
+  - uniqueID: playerbgGolden
+    sprite: {fileID: 21300000, guid: adcf24491f2aaa643b4fe134a82f4eb0, type: 3}
+  - uniqueID: playerbgRed
+    sprite: {fileID: 21300000, guid: e5ae243a81b2d424b8d36742f35e6237, type: 3}
+  - uniqueID: playerbgDefault
+    sprite: {fileID: 21300000, guid: f8d2ab605478d4380b16954da323b1a1, type: 3}
+  audioLibrary:
+  - uniqueID: BackgroundTheme
+    audioClip: {fileID: 8300000, guid: 5ea9d25edd024af45855409b8a790358, type: 3}
+  - uniqueID: ButtonClick
+    audioClip: {fileID: 8300000, guid: 53e55ea77695017418ff3fb8b7a2e50b, type: 3}
+  - uniqueID: CardDistribution
+    audioClip: {fileID: 8300000, guid: ab2c7311b2c580b46990ad497802dfe4, type: 3}
+  - uniqueID: Timer
+    audioClip: {fileID: 8300000, guid: 04497a4c6964b8944a5a6fc8d8fd1e7d, type: 3}
+  - uniqueID: CardPlayed
+    audioClip: {fileID: 8300000, guid: 9f76e6eb6144a8f4bbdc51333cdd5813, type: 3}
+  - uniqueID: GameOver
+    audioClip: {fileID: 8300000, guid: e075dc3c53acf5148983cd75dfe610c5, type: 3}
+  - uniqueID: GameLoose
+    audioClip: {fileID: 8300000, guid: e483680cd2213fe47a4bb639f0a0c705, type: 3}
+  - uniqueID: Saayda
+    audioClip: {fileID: 8300000, guid: 49ceba8cbc4a0d241be5d823bda2106a, type: 3}
+  cards:
+  - cardNumber: 0
+    cardName: 2S
+    suit: 4
+    cardSprite: {fileID: 21300000, guid: 76f26b86689c30c48b9ab760298b4e14, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 36ef13b44a6bc6743bf331647133bc9b, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: c558c9698ebabc74e965d3a4aa8516ab, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 9c4b0ccf8680ef64ab0e97f52edfda21, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 28c6bc14e5bd20140bfd4a521c0cce17, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 448a39d532e0fd84aa9c10efed2b5255, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 4bc6a28a0582f8d4cafff27c240547c1, type: 3}
+    cardID: 0
+    cardOrderValue: 12
+  - cardNumber: 0
+    cardName: 2C
+    suit: 1
+    cardSprite: {fileID: 21300000, guid: 35a89128b021499448a73262c374376c, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 119bf920ecdc12341b60c471ee10aa33, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: df1f8c879797fe7479d64005dd231476, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: b4416697e6e2c3e4d99eff1c5f9c6f2e, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 95fecb175b314984fb90e166ed420aa6, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 65a66a27ce4458a4e9d024388ed7f9c7, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 594dec8531be3ca41b7c0387205f5c7c, type: 3}
+    cardID: 1
+    cardOrderValue: 38
+  - cardNumber: 0
+    cardName: 2D
+    suit: 2
+    cardSprite: {fileID: 21300000, guid: c066dcf3e06c4e14aa12815caef03d71, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: ff6fbea6de5e51f47a2564d360938975, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 9f1ea13d8f36d5a48bb3b20c10a880ff, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 0b580d761a6b6da4bb0083990ce1478c, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: f9c2b18d6f1a4d841bd04ddb126c7d31, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: cbc6c852af8a81d4fbc522c66dbad9b1, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 83593828e5412af45b3a0e49e11d1794, type: 3}
+    cardID: 2
+    cardOrderValue: 51
+  - cardNumber: 0
+    cardName: 2H
+    suit: 3
+    cardSprite: {fileID: 21300000, guid: c718e19beac65914c9d79a701c474ad8, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: a5890003adaf9c247be502ef62c65c32, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: c731f1ffead020e40a08af5818bbe220, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 6d8208bc8a3e87b468fda9e865bb4915, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 73d98f1fcfd02994e9500bb7449f3631, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 4acfc0bc16fe62a4299f95cd490d4c02, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 3e4766a86fc9a79428ca7f2454f37292, type: 3}
+    cardID: 3
+    cardOrderValue: 25
+  - cardNumber: 1
+    cardName: 3S
+    suit: 4
+    cardSprite: {fileID: 21300000, guid: 25556aab225325f4eadc37115063aea5, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 2a3a6f1825a6a60499c799321862c73a, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: ef25550ebde791046b9ba1dbbd8dbd0b, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: ef5532fa394a7a74c95266f424121c07, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 790fb0de2164d3b4981351a9b01aea75, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 351b9dc5aad34204d9ea30e7b0e55e9c, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 2e9c6077c73843a4da4c2b2e543c6258, type: 3}
+    cardID: 4
+    cardOrderValue: 11
+  - cardNumber: 1
+    cardName: 3C
+    suit: 1
+    cardSprite: {fileID: 21300000, guid: a8bf06371450a854fa2ba7aab770b72f, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 80bd447b94a0ed14e8e019190acea391, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 74b403e9625adf644983f264d1e90421, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: dc9c679e7b642264bb1761d43fcbb7d1, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 7660f1b45c2850e4d9e27bfe66633a6c, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 295403daeaf1acc4f9469cc91d9c2411, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 59f01b14a6b440e428d0443c53295219, type: 3}
+    cardID: 5
+    cardOrderValue: 37
+  - cardNumber: 1
+    cardName: 3D
+    suit: 2
+    cardSprite: {fileID: 21300000, guid: 64ddeb22ef6af2c498276d0b9deae5d2, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 84b43403e863d184c8c3573da28f89cb, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: deed84650b9f9f2458f7f1fcf6cce989, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 60fe9532353d1bb4cbb99bb7d601593c, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 404fede18aacf0b4696836cc7f1461db, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 292cc4fb7385c414c9df08daf101974e, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 65b1ca9ca839a884ca840bb38d2746d1, type: 3}
+    cardID: 6
+    cardOrderValue: 50
+  - cardNumber: 1
+    cardName: 3H
+    suit: 3
+    cardSprite: {fileID: 21300000, guid: 6705f2287991db640875dfa41d13adfd, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 860b5344e65b22746b30b56ac337ce47, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 6f33182163d2bb948a82cef3ccbeff8c, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 78de1045294395f418fd697ae76d590f, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: ed8e7626237134347800b6ca69bf4206, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: b97d9fb669e69914999328dab9d6278c, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: e7335ecf529bdff40be6a39e9cd452c5, type: 3}
+    cardID: 7
+    cardOrderValue: 24
+  - cardNumber: 2
+    cardName: 4S
+    suit: 4
+    cardSprite: {fileID: 21300000, guid: ea34efc245d6ba34ab9e31bc5b59fd62, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: d68a2165cc3b14d4e8e18999babcd39c, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: eeb8b3f7b3634484bb04054f2f2fe2c0, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 4a415ecf3397f094b9fea9e598f7f040, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 1f65f1f0040c74541bae6e5a3e1b0799, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 79f03366b41a2764b91cd378d6e5e362, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 3cf2fb1c33c8f56468d319e35e62825d, type: 3}
+    cardID: 8
+    cardOrderValue: 10
+  - cardNumber: 2
+    cardName: 4C
+    suit: 1
+    cardSprite: {fileID: 21300000, guid: c55f908d860cbd04f9760572a3dcb6de, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 966fa8ae08103f748b199119b2e755f5, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 8d7154021d421b24ab30267544884984, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 4ecc25ed9ab426845934794e9ce9c1b0, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: f657e01a2ff07cb449ba8575a6eed6f5, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 3486fe80011381f4783fe3f85824eed0, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 4a1bfa4f35637dd47aa844274f342bb4, type: 3}
+    cardID: 9
+    cardOrderValue: 36
+  - cardNumber: 2
+    cardName: 4D
+    suit: 2
+    cardSprite: {fileID: 21300000, guid: c2d5348fd1c7e284ba177ee03ba9f352, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: b4ced05be905ab0418e66026d50146d5, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 7ecfd57ca68b57747af5da3290549068, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 85a905df06b922e4e9090de1e73ab1e9, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: d71c203528457f14492aacc41d975dbc, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: f6479662a328f484e9021089a177664d, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 879c24bd822a69a4bb5989109be12173, type: 3}
+    cardID: 10
+    cardOrderValue: 49
+  - cardNumber: 2
+    cardName: 4H
+    suit: 3
+    cardSprite: {fileID: 21300000, guid: 5eaa1a87d3a8b54428a79e843307d027, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: f00ed7f813c69bc4896723e9df233187, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: b359685677445304ba3583cf391c38b7, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 376d5e955c850634ab889bb2576acbe1, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 86224d838b701e645b7d1d3122d51827, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 8a6875cc1959d024383c3756b601676d, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 5cdc2574e82118944b466c5f7f6af662, type: 3}
+    cardID: 11
+    cardOrderValue: 23
+  - cardNumber: 3
+    cardName: 5S
+    suit: 4
+    cardSprite: {fileID: 21300000, guid: 5a15444c831d0bf438d6884df85effd9, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 71f5fc4773585c64da1f51c4bd211e75, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 201b75de02d72d346a0852e1574c7af9, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 740bcd648fc10fc4c9dcea5a14a93a58, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 5b71e09216ce1474ea5e99db9a9bac0a, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 95437e49d36a4d34a83e85cc0afb233f, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 45295add00ef92c4eab0cdfe85785b20, type: 3}
+    cardID: 12
+    cardOrderValue: 9
+  - cardNumber: 3
+    cardName: 5C
+    suit: 1
+    cardSprite: {fileID: 21300000, guid: a2a02c98ef15f464cafdb9db53be209e, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 43386842a8a77084c8f5ab89f7fd8fbb, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 932c55817b1e3d44d97ca437562b2516, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 87762973c3049ae4c9e47741b336f1e1, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: a20523cc28ea7d043a35527280c79566, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 11a454328f161c04a8daff4c4c2646e6, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 854bc4f25ad22254187c1b90b8496f37, type: 3}
+    cardID: 13
+    cardOrderValue: 35
+  - cardNumber: 3
+    cardName: 5D
+    suit: 2
+    cardSprite: {fileID: 21300000, guid: a5939aab3cca870409e3b63e91cb9704, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 06bc729de8d2fcc4f9ac9b2e55659c5a, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 4b380d09c6738eb47be5b75127fbb443, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 8173dbc333317b3478837ab287b2bc81, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: fae31e0addfcf0e44baa308e4f3a4e58, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: a967202a7c740644aa14f2e3a554a984, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: ad52aa11967dfdf46b70d043d5845182, type: 3}
+    cardID: 14
+    cardOrderValue: 48
+  - cardNumber: 3
+    cardName: 5H
+    suit: 3
+    cardSprite: {fileID: 21300000, guid: 8833dd8d9bf1abf4ebec80eb19964bb0, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 4ff52cef9ca9c124181929aaf9eb3c70, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 828d0f335dd744f4b8c0ada9cda814bb, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 9285469965725e34bb1b6fc0d17e4029, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 6333f80f12788d64e91f213049520c7c, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 955ee6954e2d3584f8031c87f7a2d9f0, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: c2d9034912ca3664c89a549665b3b229, type: 3}
+    cardID: 15
+    cardOrderValue: 22
+  - cardNumber: 4
+    cardName: 6S
+    suit: 4
+    cardSprite: {fileID: 21300000, guid: 4e33c312df23f0f4380eb3e3e16c3b1a, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: b52ef1ab50acfa444a2caf645a48410b, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 3cb8e4e3f839e4c4caf319e2c01b4703, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 535798e501fde9f46a8eba0948e32199, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: bcd322ba876075740af5b963228584fb, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: e6d9fe24e736e7542aa539d9e35b2e57, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: e082d64c1238f944daa0e8f25003534c, type: 3}
+    cardID: 16
+    cardOrderValue: 8
+  - cardNumber: 4
+    cardName: 6C
+    suit: 1
+    cardSprite: {fileID: 21300000, guid: 15f22af147224e64ebfb820fc16afd83, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: d1ae03c43a922ce4692138dbaef2a4b9, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 60754a7270e89cd439a30e195fdc6dcc, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 8e18cbb1289498b41b5ad2f3dc6e297b, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: ae900bac536b30346a959a3094c3782f, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 8ceab109c0305ae43a68dd6ff403d1ea, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 34453ecd8179be543a7e2cd7e25dcc9f, type: 3}
+    cardID: 17
+    cardOrderValue: 34
+  - cardNumber: 4
+    cardName: 6D
+    suit: 2
+    cardSprite: {fileID: 21300000, guid: 2eee6d03657462c47af0ca0f268e90b9, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 78d6f2c49e6830d449903ee37022a345, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: bfbd90f63072d034896431a502bfe118, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: bcdb42153fdd38c4492758f37ec2467a, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 838c54ff0b73c6d45b0d61faa022299a, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: a358c935c8464174f84d2b26033a8a34, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: d220b9611c98984409827545d04a8010, type: 3}
+    cardID: 18
+    cardOrderValue: 47
+  - cardNumber: 4
+    cardName: 6H
+    suit: 3
+    cardSprite: {fileID: 21300000, guid: 6ca15724754232342bdcb5efe7ff7fcc, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: d31e31e3cab00114da503669de62be69, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: cc934b61cd234414c90854c3fa84141b, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: cf1db45863b017b42a15d5e3573949f8, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 0c6d409e78f5b1c4b8e48c5f89b0a4a6, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: c0074ae2caff55d45b95317511627dfb, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 9d33db70f4b74a349901f5cb120e071f, type: 3}
+    cardID: 19
+    cardOrderValue: 21
+  - cardNumber: 5
+    cardName: 7S
+    suit: 4
+    cardSprite: {fileID: 21300000, guid: ed0187973949f5a489bd24df8f39d705, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: ee0f0729a75466f4599f166aa90dee78, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 0a77f75b03e1a23489c2d4980c027be1, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: daf588f93c9ec6c4bb1d040984c5abaa, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 2596484500e44894f87b1100430735e7, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 768fd07bb44f3d8489024f1200061ab9, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: adff3cfebcdb42d4b8aee48492f2c0fe, type: 3}
+    cardID: 20
+    cardOrderValue: 7
+  - cardNumber: 5
+    cardName: 7C
+    suit: 1
+    cardSprite: {fileID: 21300000, guid: 92760b7c0ab992c409691484443df67f, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: c807dce59761db24aa6079163f4dc6d6, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 32d92f547e7e58c4f8cb75c4964d53b3, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: e6ae423488e644f4a8c23b1128426209, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: e40554380385a234e9c49473289aeaa5, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: d0883dccb5175f346bfb6dc838c537b1, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 14b0b3c85f8e89b49913e4b688475076, type: 3}
+    cardID: 21
+    cardOrderValue: 33
+  - cardNumber: 5
+    cardName: 7D
+    suit: 2
+    cardSprite: {fileID: 21300000, guid: 08f17a03e1158e44288da16d0e46750a, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 08432abe8df5224438ba32d2e2dac8dc, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: d2e0fd38be7375d4789f56cee258b377, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: e8f5598c4d558034598e7e7a843ecb54, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: ee135440b9e04e64bbca382f00fd1704, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 156c9637116530d498a0b6b58ef8e4eb, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 7f7940ada55d9b643baa092e5876e518, type: 3}
+    cardID: 22
+    cardOrderValue: 46
+  - cardNumber: 5
+    cardName: 7H
+    suit: 3
+    cardSprite: {fileID: 21300000, guid: 5d2697dfe49e40e47a17c73e2ea0f76a, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: d70054f6247e0c146965ab8be7eac762, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 6d97a062074d8914bab26cf1a3a43785, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: bcd0b3fb6a543f244a2c269e1ec533db, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: afc0c95d025f2f247ac8a51a88482416, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 1a4b8a18ab4c9fb4aab26fd62a3d9125, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: fe726c3381d8ce24c9320a364d4e8a87, type: 3}
+    cardID: 23
+    cardOrderValue: 20
+  - cardNumber: 6
+    cardName: 8S
+    suit: 4
+    cardSprite: {fileID: 21300000, guid: e30bb623baf3b6e4b85093edff44f369, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 312d3b11b203746449c277399c0da2ec, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 2f32be463994cca4f808810d0d002bad, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: af26350e0bef22740a1bfad9b2bb558b, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 6dd6509ef2959494b86c1ac42594c5d9, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: e7ce3b8b625917e4fb4bf0b4f4d25e4b, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 518a38b63512cd741b665e68b38f4342, type: 3}
+    cardID: 24
+    cardOrderValue: 6
+  - cardNumber: 6
+    cardName: 8C
+    suit: 1
+    cardSprite: {fileID: 21300000, guid: b99e1ba1ab296144686c616d1446b660, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: acefbef222f5ed24ca39d1dbd2ffc4f4, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: a3c4e171a6d7d8544abea5f23ed4f567, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 1db15403457359d40b8b5760028ac94a, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 0386aa567a40ec241a3e8a43f6503259, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: de9c1cba533de524b9ab586cfb3fa094, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 996114e27465e1a459385976da861559, type: 3}
+    cardID: 25
+    cardOrderValue: 32
+  - cardNumber: 6
+    cardName: 8D
+    suit: 2
+    cardSprite: {fileID: 21300000, guid: 4558f2045e4616d44986cae2ad9a26ac, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: efdaeb36bced0314a89149207e69c459, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: f1b0d82d9beb9b740aa63c0925a962b7, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 9565d7927c529c24281e3babcaae3feb, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 81bcdfb87a47e1f49b15895034a4dbec, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 531bf6ab652ecba47b9814b1c9913902, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 1eaf9fc407de67145a6cade66aa6f2c6, type: 3}
+    cardID: 26
+    cardOrderValue: 45
+  - cardNumber: 6
+    cardName: 8H
+    suit: 3
+    cardSprite: {fileID: 21300000, guid: 8bceda5859365db468bef7a0a91e7633, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: ccbd02e6e9bf9324cafd2276cf203a0f, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 243233a12b05b9e4f896043fd37f4ece, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: bb30a4133a2a87f4f87fa4b9363a9b25, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 6fae05a432a19cb439c285fa063841e3, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: d8c0aefcd5c7c32458ece9c2f14b62b8, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 6772d4c6875413549b8ffe0c1dacb6b2, type: 3}
+    cardID: 27
+    cardOrderValue: 19
+  - cardNumber: 7
+    cardName: 9S
+    suit: 4
+    cardSprite: {fileID: 21300000, guid: e6744cf49a216934bbcb995640b35ee0, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: ad03d0daa59bfb449bd872605d3d85b1, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 9fcde4b63f069c745a0df207c00817d4, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: a6143c6cfd615bf4eae5632d88e7dd3b, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: c07b62b7408d36b49b36f3d57ed815cb, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 6d3354a91bf269443a28b720e4e07a76, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: a9c77850bc4226f47a248dde7d588374, type: 3}
+    cardID: 28
+    cardOrderValue: 5
+  - cardNumber: 7
+    cardName: 9C
+    suit: 1
+    cardSprite: {fileID: 21300000, guid: f27a607af2367e14e8820baadee82795, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 497301b8b1c84fc4b9ffb7e494e69495, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: d6733b00c35641247aa87bc8315a9ec5, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: d8939b852eaddcc4e9f0fd6135d8c413, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: b43d95c3ac77c6c4a835d48336642835, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: d09cad14345caff408a3449af0740671, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 27ba8983047aa664d9e2e667c5901ad9, type: 3}
+    cardID: 29
+    cardOrderValue: 31
+  - cardNumber: 7
+    cardName: 9D
+    suit: 2
+    cardSprite: {fileID: 21300000, guid: 045ad9c464250324daed9e617d4ebad2, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: b1d75e8d96a450c4e930c36e80cda53a, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: cae4a22d60cb5f440b1e09e967900362, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: ba35369f02e4f0c4cb5a48ebfaeac125, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 05540f543d1d4564a9d50441107107d7, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: da094c74078eff94584f7d211346fc23, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: c4a0e13bc8612444eb0e7ae6c8d1fa3a, type: 3}
+    cardID: 30
+    cardOrderValue: 44
+  - cardNumber: 7
+    cardName: 9H
+    suit: 3
+    cardSprite: {fileID: 21300000, guid: 02259990595d1ba42aaf8389c6f533d3, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 81227070870bfbd4991cdd7aa9989d62, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: b6829afc5614ebc4f9e14ef7da25098e, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 8535964bf7c05d145830b5bc243ee8e6, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 75f264ab937245d46b5898b5ec95f497, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: de5306d520d638141ba6875764712b98, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: bd33b6940f93e0049bde866e1c3a9ab7, type: 3}
+    cardID: 31
+    cardOrderValue: 18
+  - cardNumber: 8
+    cardName: 10S
+    suit: 4
+    cardSprite: {fileID: 21300000, guid: 3cb242c6b8ea7084fa7e247bfd627dcd, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: c8ae97809a58b724a839c50f8b8b8078, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 30561b2ae8fa80847b941439d3c03fca, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 92c2b91039e651f4888a0dfe315db920, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 8c9fcde362ceeec44a22adaa3ffa1083, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 5d1dd67a852445b4d8516baed7ed8e42, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: a39e79d3558320a48b0f1d2bdf545e30, type: 3}
+    cardID: 32
+    cardOrderValue: 4
+  - cardNumber: 8
+    cardName: 10C
+    suit: 1
+    cardSprite: {fileID: 21300000, guid: b621634462e74e64fb9e9c0866b6707b, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 188d918417eba2c4fb8bf10e19a3c49f, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 0e0f89500f2e8054ca36af986dbf3232, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 3f1b2f43095206b4faad2cc09a1889a3, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: f3dbfb0510ab73047ba9efaf2bc64729, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 1ec3cfbc7b5e5ea41aa9fef18afde2d3, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: df0e99a6280c3594ba56a2a0f4f5acd7, type: 3}
+    cardID: 33
+    cardOrderValue: 30
+  - cardNumber: 8
+    cardName: 10D
+    suit: 2
+    cardSprite: {fileID: 21300000, guid: 02723d2f0ba060c4191dad931ae28d28, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 97a08eb1d0581b648a72429cf6bf6c42, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 7ed9d424e694d6d489d4c78de7399f30, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: dd1eb9e8863774b48b0bfbd7b5de4863, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 73a43f79d62752c45a078ab7e58a3507, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 48ec6db4c91310241840d8513b1c6fcf, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 3a451c5d72f9c3b4ba28313363e0b2db, type: 3}
+    cardID: 34
+    cardOrderValue: 43
+  - cardNumber: 8
+    cardName: 10H
+    suit: 3
+    cardSprite: {fileID: 21300000, guid: a7f1256e818d9ae46b863d836cce4443, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 93c95b92d16db3f47af4fbcd638b5d70, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: c98eb10e03614784dabfaf01654da7b8, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 246e9b8db0426124c9e962ed0cb2518e, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: b57bd2a2004cb764b945fbbe7c9f873e, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 17bbce2e41d99174f8a2151a6b2bb256, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 84c9f302abd33f64fbf5b6699511a648, type: 3}
+    cardID: 35
+    cardOrderValue: 17
+  - cardNumber: 9
+    cardName: JS
+    suit: 4
+    cardSprite: {fileID: 21300000, guid: 9e683e4e998a2c34bae6d344435cb8b8, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 39a7c931e4e34f74a82db06e3590e6ef, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: b02dd929869343b42a308b59a3007d17, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: bd12609100cafe94486357ab48bb94e0, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 02ddd905aac342d458fd2687af5578f9, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: cbf2fbcec0273d0499e7cab87e7b269d, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 2f31da2571f9b1e459f9ff590217736a, type: 3}
+    cardID: 36
+    cardOrderValue: 3
+  - cardNumber: 9
+    cardName: JC
+    suit: 1
+    cardSprite: {fileID: 21300000, guid: 247bceb68563ba748a008800a5272646, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: e392bb509d68eec49a182e441b281c58, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: cd0117944b6a79e4ba93fbeea1270d77, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 35f28454e70cf514ab512b5538aa25a5, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 3b8f1d573f289d944b337e6cdbb1f04e, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: f3cf1db0c0b9b57498eaf1c9161034e5, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: be5d0873a88a994488d05310cadb59e1, type: 3}
+    cardID: 37
+    cardOrderValue: 29
+  - cardNumber: 9
+    cardName: JD
+    suit: 2
+    cardSprite: {fileID: 21300000, guid: 8e8b8d8e409486949b30fac39cb6814f, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: abf90dcc8f127fa48b6822814a83a191, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: e9ed759c1814cee4aa74d6e3122f9e8c, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 3140b30a8e3840443996fa879a78845d, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 94a7950f5b4e02e4294fe1fbcc4ad64d, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: abc006b438b91d741bcf9f69ecb85708, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 5a0557b9224ab8544a3b8e32d2a0d5c1, type: 3}
+    cardID: 38
+    cardOrderValue: 42
+  - cardNumber: 9
+    cardName: JH
+    suit: 3
+    cardSprite: {fileID: 21300000, guid: 813fe055f70e22943b70fcac643406c4, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 2d545b6e48fb9cc4cbf7b3d1f57fbf7f, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: dffe10190cecfdd478f40d10a6571128, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 47302479d97f66940ab8381328f9775e, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 625807be14cb3eb489c63ce1922fa752, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 3fedb85d809472c40856334880653d77, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: a4991b36ba4971a45a4b686a8940a5c2, type: 3}
+    cardID: 39
+    cardOrderValue: 16
+  - cardNumber: 10
+    cardName: QS
+    suit: 4
+    cardSprite: {fileID: 21300000, guid: 79c8a53fb1a00744fb3f7ea827d798c0, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 971acbb989d434741bdb1de07266daed, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: dffc9d4e177e46c43a81ada425a66e2f, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 4a453c197ac9c234c93b0c39bed9ac3f, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: ecb6ae47a8c700a459e013e99544adcc, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 4eee3e76fa130564d8db0b37d801b3a3, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 5d9f42668d9f2fe49be563c35e162ef9, type: 3}
+    cardID: 40
+    cardOrderValue: 2
+  - cardNumber: 10
+    cardName: QC
+    suit: 1
+    cardSprite: {fileID: 21300000, guid: 9dbba752a078d184da27a3a70bf27f9d, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 169c0e720b1487a4ba7d8cb02e42c705, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 6b449be2db04bfb4984c8af8db04be1d, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: a0731cb85db44cf4eb951243e18a6663, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 86afd517f1dad2d46999adf19a8d27c1, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 5c729f17620fdde4b81c9d7e05be2d52, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 79629233b0d19f14782055a4d421fcad, type: 3}
+    cardID: 41
+    cardOrderValue: 28
+  - cardNumber: 10
+    cardName: QD
+    suit: 2
+    cardSprite: {fileID: 21300000, guid: f5e78ddbe4e4a8c409b38427c443fbdc, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: ebf47961c2ae4d04db0e80a1c85d457e, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 38a36c2441e22404c8ae65934601b114, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 2aef3256031fc25449acdc5643be9671, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 61b3137cae7c79f49b0a481f9d99daee, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 3d44f9750af74bc4da35333f1278fc00, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 6d69329941b2ba84395aa0df85bb5d54, type: 3}
+    cardID: 42
+    cardOrderValue: 41
+  - cardNumber: 10
+    cardName: QH
+    suit: 3
+    cardSprite: {fileID: 21300000, guid: c4ef1d662403d65429b80fe0b9683c38, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 8bef4e6541e8b954ea625a0e8bb66609, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 189d71caf8e2fba4bbb4db64f23bcdad, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: a792725d86d4bc34ead0332c4e3b4e0e, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 9537b6d0cb53be3419eabbb1072abfda, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: acdf95feec3ef324f88f4cd8983443d5, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 47c65deb5c4efac4b9903ca266d60c34, type: 3}
+    cardID: 43
+    cardOrderValue: 15
+  - cardNumber: 11
+    cardName: KS
+    suit: 4
+    cardSprite: {fileID: 21300000, guid: a41cc53691cf3354585fe09be42a4b11, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: b0c041d9fbf0fce458d00e89f12f5e84, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: f5118f52c3d25334c941834da4081baa, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 3081ab056efc04941a4916285db592fd, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: b868c099971c6b84cbfb89961bde0dcf, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: abbfe78807229e640849a95cc5c11adb, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 5695ba7142b2b334a83103dd7d0e6b5f, type: 3}
+    cardID: 44
+    cardOrderValue: 1
+  - cardNumber: 11
+    cardName: KC
+    suit: 1
+    cardSprite: {fileID: 21300000, guid: 8df33f09e5251ea428fc648a9aa8d64c, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: b29d8f0aedc97d9489f3490868d6fd44, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: d50ecd28f3f40f344804b0749f4b66be, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: a639764f424b6374f82b3317a1d2dfe9, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: f2da64b0da45dd24b8c1ce6a6746ba2e, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 1ddcb52b575358a408c5a06f857ed526, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 45bf5394bfd319546ac19802ce5c57f2, type: 3}
+    cardID: 45
+    cardOrderValue: 27
+  - cardNumber: 11
+    cardName: KD
+    suit: 2
+    cardSprite: {fileID: 21300000, guid: 779ed40eaf9008543aa6f64ce92e2c22, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 54b098051970b2c4ab82edeee625eda1, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: a60220b68ece90448b85066a3c3009ff, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: f4c0e3b7ebc56284a87eb656ee0be5b4, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 22741a487fe99ee4dab6d9ec044d410c, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 11bd1571234d01047a7918de9ea36d64, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: e4414074396a9c04cbcf82b94fa00018, type: 3}
+    cardID: 46
+    cardOrderValue: 40
+  - cardNumber: 11
+    cardName: KH
+    suit: 3
+    cardSprite: {fileID: 21300000, guid: c8464f876d22a484b9335dd4765ee8c3, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: b0dcec27c2e0eb440be40e25165d55ea, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 3503f870926c7d64f9131a71d6efa67b, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 588ca7a5e26a5a44885d3b4c9d03b577, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 28ff5a7fda15bfe4a895f69a59b45093, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: cfb8d90a0cfcf4a47b946d4dc36009b8, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: caf7100764d72eb46be62f280cf48141, type: 3}
+    cardID: 47
+    cardOrderValue: 14
+  - cardNumber: 12
+    cardName: AS
+    suit: 4
+    cardSprite: {fileID: 21300000, guid: dfd727629e37c5d458074894091158ac, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: ecb8a1e94d772c64882c80918ea59cda, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 3bd865c29ded7764c80a9ccecf7806ca, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: fc8a2d7e11a6006459934dae83e303be, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 6fea460a74a1e0a4394811ba67a873e5, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 7ec35466f3298ba47b1290570ed3bacf, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 9281765473205c74f86c97adb22fc7a7, type: 3}
+    cardID: 48
+    cardOrderValue: 0
+  - cardNumber: 12
+    cardName: AC
+    suit: 1
+    cardSprite: {fileID: 21300000, guid: fd0c6a89e0a035c4d9f7a188282c0b59, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 0a0aab1574e3acd4b93ad7f571f3a03f, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: c1154bf993a176c4194e005787e10747, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: 683fb56413e335f4289340a983fb0dc5, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: 8221b3128f0971c479425646842629af, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 0d2cfc3b0e62c054c83b6ca073cc708f, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 29c04dc20458adb4c8b7986b1845f649, type: 3}
+    cardID: 49
+    cardOrderValue: 26
+  - cardNumber: 12
+    cardName: AD
+    suit: 2
+    cardSprite: {fileID: 21300000, guid: 2de0aea417fbcd146bcc0fd3cdfa40ec, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: e8036e1d3d9bc0d45b3d858268f76216, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: 8059773141c83ba4f848f8405d105542, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: a0a90b39f1bfac14585f55b8ee1905ac, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: f91da1ed8eaa9d14482dd085b4cf6d48, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 027e7af5d31f2b947927f4badf9aac1d, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: e5565db810596de4fbf50529625f8992, type: 3}
+    cardID: 50
+    cardOrderValue: 39
+  - cardNumber: 12
+    cardName: AH
+    suit: 3
+    cardSprite: {fileID: 21300000, guid: 3c0d2f4ec2ec6d741bceaf47425d19af, type: 3}
+    newCardSprite1: {fileID: 21300000, guid: 4c31d34962c2e6344b23ae7075e28eb1, type: 3}
+    newCardSprite2: {fileID: 21300000, guid: a9bee5cdb704107468f4b13864cfa10d, type: 3}
+    newCardSprite3: {fileID: 21300000, guid: f0249c3e9b04e9b41b865d1262f41c93, type: 3}
+    newCardSprite4: {fileID: 21300000, guid: b13b5516629a3c747894aa9e80a5a8b8, type: 3}
+    newCardSprite5: {fileID: 21300000, guid: 0c473854d7a65d6488cee5cd072d5500, type: 3}
+    newCardSprite6: {fileID: 21300000, guid: 93c152ab4a724b344813edcb00216186, type: 3}
+    cardID: 51
+    cardOrderValue: 13
+  countries:
+  - countryName: Afghanistan
+    code: afg
+    flag: {fileID: 21300000, guid: efa2cb80a95c73844ab8db74469b2861, type: 3}
+  - countryName: "\xC5land Islands"
+    code: ala
+    flag: {fileID: 21300000, guid: 566a061e29257cf41ac7780da7230b81, type: 3}
+  - countryName: Albania
+    code: alb
+    flag: {fileID: 21300000, guid: aaae91dee4f71484091a913c3fad5895, type: 3}
+  - countryName: American Samao
+    code: AmericanSamao
+    flag: {fileID: 21300000, guid: a0d0c55c83ac2b04085c52d6b476e4df, type: 3}
+  - countryName: Andorra
+    code: and
+    flag: {fileID: 21300000, guid: d3a92b9ebe1926c428e2f9f579c590d8, type: 3}
+  - countryName: Angola
+    code: ang
+    flag: {fileID: 21300000, guid: 49ff467e08f9c274791850aaae58add7, type: 3}
+  - countryName: Anguilla
+    code: ani
+    flag: {fileID: 21300000, guid: 644ffc4d46fc7034188e0ad0034da6b9, type: 3}
+  - countryName: Argentina
+    code: arg
+    flag: {fileID: 21300000, guid: acb74ee3a46af4c44a12760f8e3f947c, type: 3}
+  - countryName: Armenia
+    code: arm
+    flag: {fileID: 21300000, guid: 507c840bdfe590c40837d2c74be915f5, type: 3}
+  - countryName: Aruba
+    code: aruba
+    flag: {fileID: 21300000, guid: 8f764216909b36e478bd3a21c9419b85, type: 3}
+  - countryName: Antarctic Lands
+    code: atf
+    flag: {fileID: 21300000, guid: 4d13b9b622ef1024ab6f87532b35d5ef, type: 3}
+  - countryName: Antigua and Barbuda
+    code: atg
+    flag: {fileID: 21300000, guid: f38501ad269934243a34c35ad670fbdb, type: 3}
+  - countryName: Australia
+    code: aus
+    flag: {fileID: 21300000, guid: 5789e6ada70903848bec17e591bfed59, type: 3}
+  - countryName: Austria
+    code: aut
+    flag: {fileID: 21300000, guid: 0bba64c79d2204b4ba380539f791dc6a, type: 3}
+  - countryName: Azerbaijan
+    code: aze
+    flag: {fileID: 21300000, guid: 6425e35ff20a1e349b5deb3228cd4dd8, type: 3}
+  - countryName: Burundi
+    code: bdi
+    flag: {fileID: 21300000, guid: 0b9f21d5e8186964f968967e2d10e336, type: 3}
+  - countryName: Belgium
+    code: bel
+    flag: {fileID: 21300000, guid: 7bf48218847baf84c8636166d7dc4844, type: 3}
+  - countryName: Benin
+    code: ben
+    flag: {fileID: 21300000, guid: a1bba91d6e5e6d14d846b599803a0f7d, type: 3}
+  - countryName: Burkina Faso
+    code: bfa
+    flag: {fileID: 21300000, guid: eb2e2ad241094344685fc307f54a9d3b, type: 3}
+  - countryName: Bangladesh
+    code: bga
+    flag: {fileID: 21300000, guid: 638f2d16a134ef248b0b80783fdd56f9, type: 3}
+  - countryName: Bulgaria
+    code: bgr
+    flag: {fileID: 21300000, guid: e84ec38eaa4c39f48b894ffbb4f68b5e, type: 3}
+  - countryName: Bahrain
+    code: bhr
+    flag: {fileID: 21300000, guid: dd4b877da83b5ff449a0a254527d7d3a, type: 3}
+  - countryName: Bahamas
+    code: bhs
+    flag: {fileID: 21300000, guid: 98b637108315b02438a407081c35dd72, type: 3}
+  - countryName: Bosnia and Herzegovina
+    code: bih
+    flag: {fileID: 21300000, guid: 6c41ef647e9531b4c8d2be4aaeb63591, type: 3}
+  - countryName: France
+    code: blm
+    flag: {fileID: 21300000, guid: 1872624edc0219242a567d92186cbdd7, type: 3}
+  - countryName: Belarus
+    code: blr
+    flag: {fileID: 21300000, guid: ebc21da4a4defbc43b38d7001b67acae, type: 3}
+  - countryName: Belize
+    code: blz
+    flag: {fileID: 21300000, guid: b95a5810ef00edb47a15634972ac6837, type: 3}
+  - countryName: Bermuda
+    code: bmu
+    flag: {fileID: 21300000, guid: 2880ef34f10a4584f84f290f3cb90047, type: 3}
+  - countryName: Bolivia
+    code: bol
+    flag: {fileID: 21300000, guid: 8909508e6229ee344b58b6cd6abffb76, type: 3}
+  - countryName: Brazil
+    code: bra
+    flag: {fileID: 21300000, guid: 81565729a391ab44391f489e89039c3c, type: 3}
+  - countryName: Barbados
+    code: brb
+    flag: {fileID: 21300000, guid: 2311bfe17f0c96949848b4580f1455b0, type: 3}
+  - countryName: Brunei
+    code: brn
+    flag: {fileID: 21300000, guid: 16e92d0e86f571d4d91e36d1e6d038f4, type: 3}
+  - countryName: Bhutan
+    code: btn
+    flag: {fileID: 21300000, guid: ac177cb18b42beb43b8f0c628a27f81a, type: 3}
+  - countryName: Bouvet Island
+    code: bvt
+    flag: {fileID: 21300000, guid: b6d961e7c36171543a1380f2659b1eeb, type: 3}
+  - countryName: Canada
+    code: can
+    flag: {fileID: 21300000, guid: ed93e7979f9f6bb48b447b9fefb1fca2, type: 3}
+  - countryName: Cocos Islands
+    code: cck
+    flag: {fileID: 21300000, guid: 89ac9ee712120a74495782d0f01df4ea, type: 3}
+  - countryName: Switzerland
+    code: che
+    flag: {fileID: 21300000, guid: 59eb19c2fbf9e75488dfaf3715db1629, type: 3}
+  - countryName: Chile
+    code: chl
+    flag: {fileID: 21300000, guid: 27071b579709b684e940b9ec6431731e, type: 3}
+  - countryName: China
+    code: chn
+    flag: {fileID: 21300000, guid: 6d41f633558262e42976ce13be4debfb, type: 3}
+  - countryName: "C\xF4te d'Ivoire"
+    code: civ
+    flag: {fileID: 21300000, guid: 2a87e77eeb04ee34eb5e1396dbc8675e, type: 3}
+  - countryName: Cameroon
+    code: cmr
+    flag: {fileID: 21300000, guid: 718ed93f3375eee469eb65ef7d84b107, type: 3}
+  - countryName: Democratic Republic of the Congo
+    code: cod
+    flag: {fileID: 21300000, guid: 8331584cc4fcece43bda804500f815a7, type: 3}
+  - countryName: Cook Islands
+    code: cok
+    flag: {fileID: 21300000, guid: 451df99ad4a4d204f8b09e75606c861c, type: 3}
+  - countryName: Colombia
+    code: col
+    flag: {fileID: 21300000, guid: bb91a13d447408d4184789aa47e551e3, type: 3}
+  - countryName: Comoros
+    code: com
+    flag: {fileID: 21300000, guid: 031fa6f7f90def7458cd49688e501b3b, type: 3}
+  - countryName: Cape Verde
+    code: cpv
+    flag: {fileID: 21300000, guid: aeb5a6907e4736f41aa4cf51caae5f7d, type: 3}
+  - countryName: Costa Rica
+    code: cri
+    flag: {fileID: 21300000, guid: 6d0722a6797a8bd43b16a894e896ebcc, type: 3}
+  - countryName: Cuba
+    code: cub
+    flag: {fileID: 21300000, guid: 56445ae14ba4de041b7456d2d81559da, type: 3}
+  - countryName: "Cura\xE7ao"
+    code: cuw
+    flag: {fileID: 21300000, guid: 2ce7ec72b0814644696422ae79794531, type: 3}
+  - countryName: Christmas Island
+    code: cxr
+    flag: {fileID: 21300000, guid: a6c302e7b1ac18b4db0e5286751a3611, type: 3}
+  - countryName: Cayman Islands
+    code: cym
+    flag: {fileID: 21300000, guid: 94280c7962dd56b4385eedec8da01b7f, type: 3}
+  - countryName: Cyprus
+    code: cyp
+    flag: {fileID: 21300000, guid: d74f838fadd8c864aa170d132ba2d9f2, type: 3}
+  - countryName: Czech Republic
+    code: cze
+    flag: {fileID: 21300000, guid: 4ddab7a34aaa4c446a9991347080ff9e, type: 3}
+  - countryName: Germany
+    code: deu
+    flag: {fileID: 21300000, guid: 6f2edd965fb842148ba6a1fb9ed4e06a, type: 3}
+  - countryName: Djibouti
+    code: dji
+    flag: {fileID: 21300000, guid: 597e3446c66d1734ba8a33aacc8ddd9e, type: 3}
+  - countryName: Dominica
+    code: dma
+    flag: {fileID: 21300000, guid: 4f22e4f52fdc24645a0aed44c66d7813, type: 3}
+  - countryName: Denmark
+    code: dnk
+    flag: {fileID: 21300000, guid: b14eb3e93120bd04ab2a6e3e19604f23, type: 3}
+  - countryName: Dominican Republic
+    code: dom
+    flag: {fileID: 21300000, guid: a5cf320614ac76044b9f3d0f258e2d4c, type: 3}
+  - countryName: Algeria
+    code: dza
+    flag: {fileID: 21300000, guid: 9b94782aa14afe9408655eb66c443453, type: 3}
+  - countryName: Ecuador
+    code: ecu
+    flag: {fileID: 21300000, guid: b780e3ce92a16e04ea8c0c8fb285ab5c, type: 3}
+  - countryName: Egypt
+    code: egy
+    flag: {fileID: 21300000, guid: d6dd0e112cd028644acb9af975800073, type: 3}
+  - countryName: Eritrea
+    code: eri
+    flag: {fileID: 21300000, guid: 2c4ae098c9f80644c992388a787f568c, type: 3}
+  - countryName: Spain
+    code: esp
+    flag: {fileID: 21300000, guid: 7db162d7495d42243a636190c2ff2f0c, type: 3}
+  - countryName: Estonia
+    code: est
+    flag: {fileID: 21300000, guid: 479e0e24ff4b50546ac462888eb9ba2c, type: 3}
+  - countryName: Ethopia
+    code: eth
+    flag: {fileID: 21300000, guid: 288f8b4109ac1904b824a30072f43c79, type: 3}
+  - countryName: Oceania
+    code: Federated_States_of_Micronesia.svg
+    flag: {fileID: 21300000, guid: 064c2ccf7e7fbfa46a9300ded0af8e4e, type: 3}
+  - countryName: Finland
+    code: fin
+    flag: {fileID: 21300000, guid: 9c76a37d04dac344e82cc7cb811bb500, type: 3}
+  - countryName: Fiji
+    code: fji
+    flag: {fileID: 21300000, guid: b66d70044ad74234684c0815a1279160, type: 3}
+  - countryName: Saint Lucia
+    code: Flag_of_Saint_Lucia
+    flag: {fileID: 21300000, guid: 83400d7aaf0d52749af16578f1c241f4, type: 3}
+  - countryName: Falkland
+    code: fik
+    flag: {fileID: 21300000, guid: 43914b350db0d254e93963a62f1bfaab, type: 3}
+  - countryName: France
+    code: fra
+    flag: {fileID: 21300000, guid: 3267a08996739864384d3107787d31fc, type: 3}
+  - countryName: French Guiana
+    code: French_Guiana
+    flag: {fileID: 21300000, guid: 006fc83dcf5aa634e865c1476c160e4a, type: 3}
+  - countryName: French Polynesia
+    code: French_Polynesia
+    flag: {fileID: 21300000, guid: 60846f23484172e4299b3f78bf21297c, type: 3}
+  - countryName: Faroe Islands
+    code: fro
+    flag: {fileID: 21300000, guid: 4c3dd521f9eb5944db89e7c52d89a91d, type: 3}
+  - countryName: Micronesia
+    code: fsm
+    flag: {fileID: 21300000, guid: 1a1e882061bacf84a81e4ff462614e4d, type: 3}
+  - countryName: Gabon
+    code: gab
+    flag: {fileID: 21300000, guid: a08bcf37aef31b040b546370d29d4fc0, type: 3}
+  - countryName: United Kingdom
+    code: gbr
+    flag: {fileID: 21300000, guid: 988c63581a54d1749a479ef148c30cfe, type: 3}
+  - countryName: Georgia
+    code: geo
+    flag: {fileID: 21300000, guid: 53afa5dc14127b5479dafa44a209931c, type: 3}
+  - countryName: Guernsey
+    code: ggy
+    flag: {fileID: 21300000, guid: dd56d882dfa393147859a1d4b516337c, type: 3}
+  - countryName: Ghana
+    code: gha
+    flag: {fileID: 21300000, guid: b849ed3509e5c28428ee035a94c13562, type: 3}
+  - countryName: Gibraltar
+    code: gib
+    flag: {fileID: 21300000, guid: ae7aa32837cb3aa4ab045a33aebb062e, type: 3}
+  - countryName: Guinea
+    code: gin
+    flag: {fileID: 21300000, guid: 2db6a66422502d24e80207453c30065c, type: 3}
+  - countryName: Guadeloupe
+    code: glp
+    flag: {fileID: 21300000, guid: 92d059595cb08214b8ba8ff64c19ba04, type: 3}
+  - countryName: Gambia
+    code: gmb
+    flag: {fileID: 21300000, guid: ed09238a861fa994f8f94aa1f0242fbc, type: 3}
+  - countryName: Bissau
+    code: gnb
+    flag: {fileID: 21300000, guid: 3ad1246e8c41a78488a447791c76a053, type: 3}
+  - countryName: Equatorial Guinea
+    code: gnq
+    flag: {fileID: 21300000, guid: 0a2edc7c93c289a46911ca51527a98c1, type: 3}
+  - countryName: Greece
+    code: grc
+    flag: {fileID: 21300000, guid: 3860a6e460ec8bf4c84eac373da0a121, type: 3}
+  - countryName: Grenada
+    code: grd
+    flag: {fileID: 21300000, guid: 2fa4ae4f02400aa4c83efaee1b35be8a, type: 3}
+  - countryName: Greenland
+    code: grl
+    flag: {fileID: 21300000, guid: f1da49d9a8905b34bb85b233e8c15ec5, type: 3}
+  - countryName: Guatemala
+    code: gtm
+    flag: {fileID: 21300000, guid: 50cd12573faf0a749ad7de23ad470a66, type: 3}
+  - countryName: French Guiana
+    code: guf
+    flag: {fileID: 21300000, guid: b80e3ae99add0834caa9756fc2cb6415, type: 3}
+  - countryName: Guam
+    code: gum
+    flag: {fileID: 21300000, guid: 2f42e8be209421c47b1574bdab1ef70a, type: 3}
+  - countryName: Guyana
+    code: guy
+    flag: {fileID: 21300000, guid: 8762fc2e59ba19d438f8234c6414bb27, type: 3}
+  - countryName: Hongkong
+    code: hkg
+    flag: {fileID: 21300000, guid: 15c33595a282f3549ac0868fc86d7a0f, type: 3}
+  - countryName: Heard Island and McDonald Islands
+    code: hmd
+    flag: {fileID: 21300000, guid: e68d840bb7e1c9f4a9ed978e903ba5dd, type: 3}
+  - countryName: Honduras
+    code: hnd
+    flag: {fileID: 21300000, guid: bb899b304b47eec4c83513427cc2af49, type: 3}
+  - countryName: Croatia
+    code: hrv
+    flag: {fileID: 21300000, guid: b9a4556588fcf2a44851c81d101090a1, type: 3}
+  - countryName: Hungary
+    code: hun
+    flag: {fileID: 21300000, guid: d0a290312f99c4b4da5ba37c1607b6e4, type: 3}
+  - countryName: Indonesian
+    code: idn
+    flag: {fileID: 21300000, guid: 41bc82e6541419647a155939deea6fcd, type: 3}
+  - countryName: Isle of Man
+    code: imn
+    flag: {fileID: 21300000, guid: feb86f67f5157e142a25fb3991b04f4e, type: 3}
+  - countryName: India
+    code: ind
+    flag: {fileID: 21300000, guid: 0ccd4208aa9bcb647bc15822b8d91e41, type: 3}
+  - countryName: British Indian Ocean Territory
+    code: iot
+    flag: {fileID: 21300000, guid: a8df5f574f133514e82253dfdd6ce9f1, type: 3}
+  - countryName: Ireland
+    code: irl
+    flag: {fileID: 21300000, guid: 6392a25283183c24989406755bbf75a3, type: 3}
+  - countryName: Iran
+    code: irn
+    flag: {fileID: 21300000, guid: 2469107409418894c8d5905206c7a0a7, type: 3}
+  - countryName: Iraq
+    code: irq
+    flag: {fileID: 21300000, guid: ee94a618149cb5941acd565eb49943fe, type: 3}
+  - countryName: Iceland
+    code: isl
+    flag: {fileID: 21300000, guid: 8758b5a24e1cdd14194ec591d637c407, type: 3}
+  - countryName: Israel
+    code: isr
+    flag: {fileID: 21300000, guid: d535e0ed3ef1f3b4990f6d2f81c8c9d0, type: 3}
+  - countryName: Italy
+    code: ita
+    flag: {fileID: 21300000, guid: 3c7a44e90d491e04198e53e0625b56fb, type: 3}
+  - countryName: Jamaica
+    code: jam
+    flag: {fileID: 21300000, guid: 47ab8fcdd7fce2c4cb82a3d56311a809, type: 3}
+  - countryName: Jersey
+    code: jey
+    flag: {fileID: 21300000, guid: 3eec3d2f1cf05f1439f6d169cb330de5, type: 3}
+  - countryName: Jordan
+    code: jor
+    flag: {fileID: 21300000, guid: e18e8d29d3187ed4bb8a79cac50bda7c, type: 3}
+  - countryName: Japan
+    code: jpn
+    flag: {fileID: 21300000, guid: 214552accdb46a5439777e8f9d283f1f, type: 3}
+  - countryName: Kazakhstan
+    code: kaz
+    flag: {fileID: 21300000, guid: 67e973063dbd55d42a1a35b088ef08a4, type: 3}
+  - countryName: Kenya
+    code: ken
+    flag: {fileID: 21300000, guid: 5d91c950cf4f45f498b08923261f5e42, type: 3}
+  - countryName: Kyrgyzstan
+    code: kgz
+    flag: {fileID: 21300000, guid: a9351028742c42b49bcff2433ff3355d, type: 3}
+  - countryName: Cambodia
+    code: khm
+    flag: {fileID: 21300000, guid: 56b4045275353dc408abb737d3e46a8c, type: 3}
+  - countryName: Kiribati
+    code: kir
+    flag: {fileID: 21300000, guid: ae3e05f1aede35e4ea06f2789df0483a, type: 3}
+  - countryName: Saint Kitts and Nevis
+    code: kna
+    flag: {fileID: 21300000, guid: e84fe8a40b1e87c4a9cd8fac5793f6f4, type: 3}
+  - countryName: South Korea
+    code: kor
+    flag: {fileID: 21300000, guid: 9b04caf2ac00953458acc799f09d76a4, type: 3}
+  - countryName: Kuwait
+    code: kwt
+    flag: {fileID: 21300000, guid: 38e3385ae0d637c478b9ef0c261316f8, type: 3}
+  - countryName: The Lao People's Democratic Republic
+    code: lao
+    flag: {fileID: 21300000, guid: 9f234026a2b49f849b5d1ca79532fd9d, type: 3}
+  - countryName: Lebanon
+    code: lbn
+    flag: {fileID: 21300000, guid: df1d8d784df76d64f920a80f0e92ef56, type: 3}
+  - countryName: Liberia
+    code: lbr
+    flag: {fileID: 21300000, guid: b55dcc980249e524293cd76e1d00f41b, type: 3}
+  - countryName: Libya
+    code: lby
+    flag: {fileID: 21300000, guid: b461aaa03e9080348872c1d166cdb86c, type: 3}
+  - countryName: Saint Lucia
+    code: lca
+    flag: {fileID: 21300000, guid: c116737ed223096498de744d84261cc7, type: 3}
+  - countryName: Liechtenstein
+    code: lie
+    flag: {fileID: 21300000, guid: a3bd30c410ed48c498288beb1b879263, type: 3}
+  - countryName: Sri Lanka
+    code: lka
+    flag: {fileID: 21300000, guid: 28bfcede37589494181c33e09271a8df, type: 3}
+  - countryName: Lesotho
+    code: lso
+    flag: {fileID: 21300000, guid: a59a1b301d678f94aa62e9b23f158eac, type: 3}
+  - countryName: Geneva
+    code: ltu
+    flag: {fileID: 21300000, guid: 5064215b660cb4a42b12ce0507e43c07, type: 3}
+  - countryName: Luxembourg
+    code: lux
+    flag: {fileID: 21300000, guid: 4e9371ca764218b478f3605c5fd5e2dc, type: 3}
+  - countryName: Latvia
+    code: lva
+    flag: {fileID: 21300000, guid: abacf58b693b66b40ba445101e294253, type: 3}
+  - countryName: North Macedonia
+    code: maf
+    flag: {fileID: 21300000, guid: 19ba4ecfdd4b38942ae06339c63c7e7b, type: 3}
+  - countryName: Saint Martin
+    code: mar
+    flag: {fileID: 21300000, guid: c2ed93e1717eb9b4aa00f5433268edcb, type: 3}
+  - countryName: Morocco
+    code: mco
+    flag: {fileID: 21300000, guid: b1641deab01bd5343991bc5fa4f2d18a, type: 3}
+  - countryName: Moldova
+    code: mda
+    flag: {fileID: 21300000, guid: 6822cf88f6adaaa48963feb6ba240c9b, type: 3}
+  - countryName: Madagascar
+    code: mdg
+    flag: {fileID: 21300000, guid: 84416c03825251c489e3f800570fd044, type: 3}
+  - countryName: Maldives
+    code: mdv
+    flag: {fileID: 21300000, guid: 4fd87e210d7146c4da86b366fb714a73, type: 3}
+  - countryName: Mexico
+    code: mex
+    flag: {fileID: 21300000, guid: 60fa62b2f68286745ba2c5c653b0ad40, type: 3}
+  - countryName: Marshall Islands
+    code: mhl
+    flag: {fileID: 21300000, guid: 6f5a4a3fd70f4824d94acdb2d238d7cb, type: 3}
+  - countryName: North Macedonia
+    code: mkd
+    flag: {fileID: 21300000, guid: eeb932ef3ef74ba4ab018f198a6621b9, type: 3}
+  - countryName: Mali
+    code: mli
+    flag: {fileID: 21300000, guid: 458cab5be8aee794286530d3d218cf02, type: 3}
+  - countryName: Malta
+    code: mlt
+    flag: {fileID: 21300000, guid: 75555f750edd6a54eae81ca330611845, type: 3}
+  - countryName: Myanmar
+    code: mmr
+    flag: {fileID: 21300000, guid: 4ffa90ca78414e042a9e3dc2bb61fb8b, type: 3}
+  - countryName: Montenegro
+    code: mne
+    flag: {fileID: 21300000, guid: 3540e25088dcd5f499263e7aeb57f6aa, type: 3}
+  - countryName: Mongolia
+    code: mng
+    flag: {fileID: 21300000, guid: d99464540155066469e38440d799c7f5, type: 3}
+  - countryName: Northern Mariana Islands
+    code: mnp
+    flag: {fileID: 21300000, guid: 6f3ee5ec043d8764cae96fe7ad82ff7a, type: 3}
+  - countryName: Mozambique
+    code: moz
+    flag: {fileID: 21300000, guid: 23143e9ea033a2142a815c9bb1ee641f, type: 3}
+  - countryName: Mauritania
+    code: mrt
+    flag: {fileID: 21300000, guid: c6d6e8059b4d290448bff64f7544757b, type: 3}
+  - countryName: Montserrat
+    code: msr
+    flag: {fileID: 21300000, guid: c5f3b32623a43584b92f18e31561d5e2, type: 3}
+  - countryName: Mauritius
+    code: mus
+    flag: {fileID: 21300000, guid: 616c1b68b1215f74fa6bdcb681e799d1, type: 3}
+  - countryName: Malawi
+    code: mwi
+    flag: {fileID: 21300000, guid: efc12e6959c2fbc4fb7ce565756b1c71, type: 3}
+  - countryName: Malaysia
+    code: mys
+    flag: {fileID: 21300000, guid: d0fa291a404cf7e47892f2c1789c9d72, type: 3}
+  - countryName: Namibia
+    code: nam
+    flag: {fileID: 21300000, guid: 93b1dc096e1340d4b92b00e15c7d9eba, type: 3}
+  - countryName: Niger
+    code: ner
+    flag: {fileID: 21300000, guid: 3f67efc43a8ef084db523f01ae0403b5, type: 3}
+  - countryName: Norfolk Island
+    code: nfk
+    flag: {fileID: 21300000, guid: 9dc8fc5c63920f74ea057a23af45b5ae, type: 3}
+  - countryName: Nigeria
+    code: nga
+    flag: {fileID: 21300000, guid: b785e5a1f1c88ed438f627c9bd4d8776, type: 3}
+  - countryName: Nicaragua
+    code: nic
+    flag: {fileID: 21300000, guid: e306daa081ab472458a297c89df871a6, type: 3}
+  - countryName: Niue
+    code: niu
+    flag: {fileID: 21300000, guid: 812e6c3722214fe458ced70cf2b9e202, type: 3}
+  - countryName: Netherlands
+    code: nld
+    flag: {fileID: 21300000, guid: c73b5ada3dff2e1449af039dc41e59bd, type: 3}
+  - countryName: Norway
+    code: nor
+    flag: {fileID: 21300000, guid: f0741a2f754250b40922aaf809668c0f, type: 3}
+  - countryName: North Korea
+    code: northKorea
+    flag: {fileID: 21300000, guid: c6c24a37b81387848b7186d27ec486ec, type: 3}
+  - countryName: Nepal
+    code: npl
+    flag: {fileID: 21300000, guid: 06fcb2722657cb3459df8413d3b74acf, type: 3}
+  - countryName: Nauru
+    code: nru
+    flag: {fileID: 21300000, guid: 693b90b81cef97a44a6e7517ec17e26b, type: 3}
+  - countryName: New Zealand
+    code: nzl
+    flag: {fileID: 21300000, guid: 0f02a8c09b07c1e40947442b1e5d070d, type: 3}
+  - countryName: Oman
+    code: omn
+    flag: {fileID: 21300000, guid: 7113b872b23dd494487219eeb9b565bd, type: 3}
+  - countryName: Pakistan
+    code: pak
+    flag: {fileID: 21300000, guid: a5f07a8a321f0a04e86c88630a0a4fee, type: 3}
+  - countryName: Panama
+    code: pan
+    flag: {fileID: 21300000, guid: eb860a20a89d5554bbfe22ea2c9d613e, type: 3}
+  - countryName: Peru
+    code: per
+    flag: {fileID: 21300000, guid: 2c9c5053f4c70734ead8373128976ec8, type: 3}
+  - countryName: Philippines
+    code: phl
+    flag: {fileID: 21300000, guid: b25f4ed37c315f14880d9b8ee4d7286a, type: 3}
+  - countryName: Palau
+    code: plw
+    flag: {fileID: 21300000, guid: 28075e2b3e97fe64d95fc5ad5331d83c, type: 3}
+  - countryName: Papua New Guinea
+    code: png
+    flag: {fileID: 21300000, guid: 75531a41b304a754f8d8240e26bba6a0, type: 3}
+  - countryName: Poland
+    code: pol
+    flag: {fileID: 21300000, guid: 5faaafce2fb00ac46a36d8b951e217c0, type: 3}
+  - countryName: Puerto Rico
+    code: pri
+    flag: {fileID: 21300000, guid: d5d808cfc9554064f905001fae36cd7d, type: 3}
+  - countryName: Portugal
+    code: prt
+    flag: {fileID: 21300000, guid: 56cb0bfd1fc4fd244b0cca80b14e5b68, type: 3}
+  - countryName: Paraguay
+    code: pry
+    flag: {fileID: 21300000, guid: e65ecaa27881a0f42a578a1b73c2cb4c, type: 3}
+  - countryName: French Polynesia
+    code: pyf
+    flag: {fileID: 21300000, guid: 90bf8d697b6ebaa47a98caab3e86b22f, type: 3}
+  - countryName: Qatar
+    code: qat
+    flag: {fileID: 21300000, guid: 4e2fceea9a942e146bbcbd4537f9dc20, type: 3}
+  - countryName: "R\xE9union"
+    code: reu
+    flag: {fileID: 21300000, guid: ea892e91fcad6194a942465a7df18370, type: 3}
+  - countryName: Romania
+    code: rou
+    flag: {fileID: 21300000, guid: daff577df9ffd1740b9e65b9c8b0a2fd, type: 3}
+  - countryName: Russia
+    code: rus
+    flag: {fileID: 21300000, guid: c24f37b2b02cc5542b08fd0e0751f873, type: 3}
+  - countryName: Rwanda
+    code: rwa
+    flag: {fileID: 21300000, guid: bcb6c0e22b193fb4d9923b9d8dbad348, type: 3}
+  - countryName: Saint Kitts and Nevis
+    code: Saint_Kitts_and_Nevis.svg
+    flag: {fileID: 21300000, guid: 2fe0b964190509746b2db294cf4bad9f, type: 3}
+  - countryName: San Marinopng
+    code: San_Marinopng
+    flag: {fileID: 21300000, guid: a8d1877086a19f54b8c3c18eafe6c473, type: 3}
+  - countryName: Saudi Arabia
+    code: sau
+    flag: {fileID: 21300000, guid: cde7dc4a9676ebf4984b16606fc54c24, type: 3}
+  - countryName: Sudan
+    code: sdn
+    flag: {fileID: 21300000, guid: 2c0f48a8180ae1546ad79d8a76013027, type: 3}
+  - countryName: Senegal
+    code: sen
+    flag: {fileID: 21300000, guid: 20e2ea4e1027c78438160f51d1923d97, type: 3}
+  - countryName: Singapore
+    code: sgp
+    flag: {fileID: 21300000, guid: 621c6240c533eaa44a8e4c54b520ba1d, type: 3}
+  - countryName: Solomon Islands
+    code: slb
+    flag: {fileID: 21300000, guid: 01a366e596a9eda4d9812cf239e8ef9b, type: 3}
+  - countryName: Sierra Leone
+    code: sle
+    flag: {fileID: 21300000, guid: ff04079d0ed79634aa3292d20f0a4143, type: 3}
+  - countryName: El Salvador
+    code: slv
+    flag: {fileID: 21300000, guid: d25ce6945b5a7cc4e8d738d76f168b4b, type: 3}
+  - countryName: San Marino
+    code: smr
+    flag: {fileID: 21300000, guid: b3881e5855a73024e87acc966ec0b39f, type: 3}
+  - countryName: Somalia
+    code: som
+    flag: {fileID: 21300000, guid: c68c11dddb514e74b8bbe34527f08df2, type: 3}
+  - countryName: Serbia
+    code: srb
+    flag: {fileID: 21300000, guid: a6023531261197945973aa3105f5d077, type: 3}
+  - countryName: "S\xE3o Tom\xE9 and Pr\xEDncipe"
+    code: stp
+    flag: {fileID: 21300000, guid: a19c1ffa711762a4ea7825e4a5c3673e, type: 3}
+  - countryName: Suriname
+    code: sur
+    flag: {fileID: 21300000, guid: 3571f65a82696c045bdb952aedd085e2, type: 3}
+  - countryName: Slovakia
+    code: svk
+    flag: {fileID: 21300000, guid: 5069417cfcbe884419fd34c7a2c7b92d, type: 3}
+  - countryName: Slovenia
+    code: svn
+    flag: {fileID: 21300000, guid: 31e482affc3953b4891cc91f344ad185, type: 3}
+  - countryName: Sweden
+    code: swe
+    flag: {fileID: 21300000, guid: af9ca2f76c34e704db729aa69fd0bac4, type: 3}
+  - countryName: Eswatini
+    code: swz
+    flag: {fileID: 21300000, guid: 4535fbb56da0bb44693bec0a060aec78, type: 3}
+  - countryName: Seychelles
+    code: syc
+    flag: {fileID: 21300000, guid: 943c40ea678c45f4c97371c199f2a066, type: 3}
+  - countryName: Syria
+    code: syr
+    flag: {fileID: 21300000, guid: e72741cfc55f18f409d47adc327e62b3, type: 3}
+  - countryName: Turks and Caicos Islands
+    code: tca
+    flag: {fileID: 21300000, guid: 2a1ba0ecf1eed054d9f67dfec46e53fa, type: 3}
+  - countryName: Togo
+    code: tgo
+    flag: {fileID: 21300000, guid: 704ce1b31fe3aa846aed3998e05fc491, type: 3}
+  - countryName: Thailand
+    code: tha
+    flag: {fileID: 21300000, guid: 44b876d520ae54e4f8c0b1055b11feb0, type: 3}
+  - countryName: The Northern Mariana Islands
+    code: the_Northern_Mariana_Islands
+    flag: {fileID: 21300000, guid: bef5e5738caa4cd43848488abffcf872, type: 3}
+  - countryName: Tajikistan
+    code: tjk
+    flag: {fileID: 21300000, guid: 75dbdd3b347b2b14c953e539f2faa891, type: 3}
+  - countryName: Tokelau
+    code: tkl
+    flag: {fileID: 21300000, guid: 46cbe130743125b46a9e27cf66f751ec, type: 3}
+  - countryName: Timor-Leste
+    code: tls
+    flag: {fileID: 21300000, guid: ab4418a75bde658438c2e6f0a28d0475, type: 3}
+  - countryName: Tonga
+    code: ton
+    flag: {fileID: 21300000, guid: 6773eb68bc0df704987ec02137fa2b18, type: 3}
+  - countryName: Trinidad and Tobago
+    code: tto
+    flag: {fileID: 21300000, guid: 6e2f26f96829b624998c92be0fcb0e2d, type: 3}
+  - countryName: Tunisia
+    code: tun
+    flag: {fileID: 21300000, guid: 0adcb0bd0b263a14aa2443adc13eac26, type: 3}
+  - countryName: Turkey
+    code: tur
+    flag: {fileID: 21300000, guid: 9590df75be9dad44e9720dd816750b1e, type: 3}
+  - countryName: Taiwan
+    code: twn
+    flag: {fileID: 21300000, guid: d5c1df9521ebecc4798efe3eb70079b2, type: 3}
+  - countryName: Tanzania
+    code: tza
+    flag: {fileID: 21300000, guid: bdd000e57fb52af41b8afe5ad446f634, type: 3}
+  - countryName: Uganda
+    code: uga
+    flag: {fileID: 21300000, guid: f16fc53586764e5488eb9544069425b4, type: 3}
+  - countryName: Ukraine
+    code: ukr
+    flag: {fileID: 21300000, guid: 99fe9a67fd5f06e4ba998e89c49fe87b, type: 3}
+  - countryName: United Arab Emirates
+    code: United_Arab_Emirates
+    flag: {fileID: 21300000, guid: bc6de7971f11a404c9ef0a18d9534d03, type: 3}
+  - countryName: Uzbekistan
+    code: uzb
+    flag: {fileID: 21300000, guid: 7fbcc7ceeb105ee4a989f856f982875c, type: 3}
+  - countryName: Yemen
+    code: yem
+    flag: {fileID: 21300000, guid: 4a53d92526d1df54d9b000e0e4aa803b, type: 3}
+  - countryName: Zimbabwe
+    code: zwe
+    flag: {fileID: 21300000, guid: e6c8dd58adcee0f46977da6ecd199c91, type: 3}

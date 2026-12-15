@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ForgotPassTable_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 214c8696926ab4f4bb7f570fce497ee7, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 6646550528
+    m_Localized: FORGOT PASSWORD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 249115070464
+    m_Localized: Registered Email ID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 408729309184
+    m_Localized: SEND
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1376418156544
+    m_Localized: OTP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1510560387072
+    m_Localized: An OTP has been sent to your registered Email ID. Please enter the
+      OTP to continue.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

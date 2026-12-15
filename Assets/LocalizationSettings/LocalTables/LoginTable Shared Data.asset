@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: LoginTable Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: LoginTable
+  m_TableCollectionNameGuidString: 384551d13d8b6d347b47d03b4d74d29a
+  m_Entries:
+  - m_Id: 17438494720
+    m_Key: login
+    m_Metadata:
+      m_Items: []
+  - m_Id: 330534899712
+    m_Key: email_id
+    m_Metadata:
+      m_Items: []
+  - m_Id: 417474433024
+    m_Key: password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 540182990848
+    m_Key: forgot_password?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 875723116544
+    m_Key: or_continue_with
+    m_Metadata:
+      m_Items: []
+  - m_Id: 946594271232
+    m_Key: go_to_register
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5197256796930310345
+  references:
+    version: 2
+    RefIds:
+    - rid: 5197256796930310345
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1716651409391

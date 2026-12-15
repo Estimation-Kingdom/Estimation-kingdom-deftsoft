@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: JoinRoomTable_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: f171d95b09ee0f2498b44ace199a7119, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 7959367680
+    m_Localized: JOIN ROOM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 123382419456
+    m_Localized: Enter room ID to join the match.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 198674370560
+    m_Localized: Enter Room ID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 263572836352
+    m_Localized: READY
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
